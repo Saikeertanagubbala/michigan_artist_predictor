@@ -1,0 +1,6 @@
+.env
+cache/
+mlruns/
+mlflow.db
+__pycache__/
+models/*-2*.joblib

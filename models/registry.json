@@ -1,0 +1,92 @@
+[
+  {
+    "target": "returned_12mo",
+    "version": "20261207-203204",
+    "trained_on": "2026-12-07",
+    "model": "logreg",
+    "setting": 0.1,
+    "features": [
+      "prior_mi_visits",
+      "months_since_prev_visit",
+      "past_return_rate",
+      "regions_played_before",
+      "shows_in_visit",
+      "set_length",
+      "played_venue_before",
+      "log_listeners",
+      "plays_per_listener",
+      "main_region",
+      "season",
+      "top_genre"
+    ],
+    "rows": {
+      "train": 17764,
+      "valid": 3544,
+      "test": 12743
+    },
+    "test_metrics": {
+      "n": 12743,
+      "yes_rate": 0.395,
+      "precision_yes": 0.583,
+      "recall_yes": 0.55,
+      "f1_yes": 0.566,
+      "roc_auc": 0.704,
+      "pr_auc": 0.609
+    },
+    "baseline_test_metrics": {
+      "n": 12743,
+      "yes_rate": 0.395,
+      "precision_yes": 0.468,
+      "recall_yes": 0.832,
+      "f1_yes": 0.599,
+      "roc_auc": 0.607,
+      "pr_auc": 0.456
+    },
+    "test_auc_without_lastfm": 0.718
+  },
+  {
+    "target": "new_region",
+    "version": "20261207-203219",
+    "trained_on": "2026-12-07",
+    "model": "xgboost",
+    "setting": 3,
+    "features": [
+      "prior_mi_visits",
+      "months_since_prev_visit",
+      "past_return_rate",
+      "regions_played_before",
+      "shows_in_visit",
+      "set_length",
+      "played_venue_before",
+      "log_listeners",
+      "plays_per_listener",
+      "main_region",
+      "season",
+      "top_genre"
+    ],
+    "rows": {
+      "train": 7735,
+      "valid": 1293,
+      "test": 5038
+    },
+    "test_metrics": {
+      "n": 5038,
+      "yes_rate": 0.546,
+      "precision_yes": 0.754,
+      "recall_yes": 0.672,
+      "f1_yes": 0.711,
+      "roc_auc": 0.754,
+      "pr_auc": 0.772
+    },
+    "baseline_test_metrics": {
+      "n": 5038,
+      "yes_rate": 0.546,
+      "precision_yes": 0.626,
+      "recall_yes": 0.641,
+      "f1_yes": 0.634,
+      "roc_auc": 0.59,
+      "pr_auc": 0.598
+    },
+    "test_auc_without_lastfm": 0.749
+  }
+]
