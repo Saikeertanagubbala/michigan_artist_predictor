@@ -174,6 +174,9 @@ def describe_feature(f, v):
     return f"{f}: {v}"
 
 
+HIDDEN_FROM_EXPLANATION = {"top_genre"}
+
+
 def explain_prediction(model, row: dict, features: list, typical: dict):
     """For each feature: how many points the probability drops (or rises) if that one
     feature were swapped for a typical visit's value. Positive = pushes toward YES."""
@@ -187,7 +190,9 @@ def explain_prediction(model, row: dict, features: list, typical: dict):
     base = predict(row)
     effects = []
     for f in features:
-        if f not in typical:
+        # genre stays in the model but is not listed: ~4 in 10 artists have no MusicBrainz genre,
+        # so the "typical" genre is other/unknown, which is not a meaningful comparison
+        if f not in typical or f in HIDDEN_FROM_EXPLANATION:
             continue
         swapped = dict(row)
         swapped[f] = typical[f]
@@ -226,13 +231,19 @@ def fmt_pct(val):
 
 
 def likelihood_tag(prob):
+    """Label for one predicted probability, using fixed cutoffs (not a comparison with other artists)."""
     if pd.isna(prob):
         return ""
     if prob >= 0.65:
-        return "High"
+        return "High (65% or more)"
     if prob >= 0.35:
-        return "Moderate"
-    return "Low"
+        return "Moderate (35–64%)"
+    return "Low (under 35%)"
+
+
+PROB_HELP = ("The model's predicted probability for this artist's most recent Michigan visit, based on "
+             "that visit and the artist's own Michigan history. It is not a comparison with other artists. "
+             "Low = under 35%, Moderate = 35–64%, High = 65% or more.")
 
 
 # ---------------------------------------------------------------------------
@@ -309,11 +320,14 @@ if is_local == 1:
         c1.metric("MI Shows (last 12 months)", int(local_row["shows_last_12mo"]),
                   delta=f"{int(local_row['change_vs_prev_year']):+d} vs previous year")
         c2.metric("Regions Reached (last 12 months)", int(local_row["n_regions_last_12mo"]),
-                  delta=str(local_row["regions_last_12mo"]) if pd.notna(local_row["regions_last_12mo"]) else "", delta_color="off")
-        c3.metric("Last Show", str(local_row["last_show"]), delta=f"{local_row['last_venue']}, {local_row['last_city']}", delta_color="off")
+                  delta=str(local_row["regions_last_12mo"]) if pd.notna(local_row["regions_last_12mo"]) else "", delta_color="off",
+                  delta_arrow="off")
+        c3.metric("Last Show", str(local_row["last_show"]), delta=f"{local_row['last_venue']}, {local_row['last_city']}",
+                  delta_color="off", delta_arrow="off")
     else:
         c1.metric("Michigan Visits", len(artist_visits))
-        c3.metric("Last Visit", str(latest["start"]), delta=f"{latest['cities']} ({latest['main_region']})", delta_color="off")
+        c3.metric("Last Visit", str(latest["start"]), delta=f"{latest['cities']} ({latest['main_region']})",
+              delta_color="off", delta_arrow="off")
 
 elif len(artist_live) > 0:
     live_row = artist_live.sort_values("start", ascending=False).iloc[0]
@@ -322,24 +336,39 @@ elif len(artist_live) > 0:
 
     c1, c2, c3 = st.columns(3)
     with c1:
-        st.metric("Return in 12 Months", fmt_pct(p_ret), delta=likelihood_tag(p_ret), delta_color="off")
+        st.metric("Return in 12 Months", fmt_pct(p_ret), delta=likelihood_tag(p_ret), delta_color="off",
+                  delta_arrow="off", help=PROB_HELP)
         if pd.notna(p_ret):
             st.progress(min(max(p_ret, 0.0), 1.0))
     with c2:
-        st.metric("New MI Region (if returning)", fmt_pct(p_reg), delta=likelihood_tag(p_reg), delta_color="off")
+        st.metric("New MI Region (if returning)", fmt_pct(p_reg), delta=likelihood_tag(p_reg), delta_color="off",
+                  delta_arrow="off", help=PROB_HELP)
         if pd.notna(p_reg):
             st.progress(min(max(p_reg, 0.0), 1.0))
     with c3:
-        st.metric("Last Visit", str(live_row["start"]), delta=f"{live_row['cities']} ({live_row['main_region']})", delta_color="off")
+        st.metric("Last Visit", str(live_row["start"]), delta=f"{live_row['cities']} ({live_row['main_region']})",
+                  delta_color="off", delta_arrow="off")
+    st.caption("Both percentages are the model's predicted probability for this artist's most recent Michigan "
+               "visit, not a comparison with other artists. Low = under 35%, Moderate = 35–64%, High = 65% or more.")
 
     # Why this probability? Use this visit's features from visits.csv
     visit_match = artist_visits[artist_visits["start"] == live_row["start"]]
     if len(visit_match) > 0 and models:
         feature_row = visit_match.iloc[0].to_dict()
         with st.expander("🔍 Why these probabilities?", expanded=True):
-            st.caption("Each factor shows how many percentage points it moves the probability compared with a "
-                       "typical touring visit (green pushes toward YES, red toward NO). Built only from what "
-                       "was known when this visit happened.")
+            st.caption(
+                "Each row shows how many percentage points one factor moves this artist's probability compared "
+                "with a typical touring visit (the median of each number and the most common region and season "
+                "in past touring visits). Think of this table as the reasoning behind the percentages you see "
+                "for this artist above. Green pushes toward YES, red toward NO. The factors cover the artist's "
+                "Michigan history (earlier visits, time since the last one, past return rate, regions and venues "
+                "played before) and this visit itself (number of shows, songs per show, region, season)."
+            )
+            st.caption(
+                "*These are patterns the model learned from past setlist.fm data, not causes, and each factor is "
+                "measured on its own, so the points don't add up to the probability. Genre is used by the model "
+                "but not listed, because about 4 in 10 artists have no genre on MusicBrainz.*"
+            )
             why_cols = st.columns(2)
             for col, (target, title) in zip(why_cols, [("returned_12mo", "Return in 12 months"),
                                                         ("new_region", "New region (if returning)")]):
@@ -360,7 +389,8 @@ else:
     c1, c2, c3 = st.columns(3)
     c1.metric("Live Prediction", "Outside 12m Window")
     c2.metric("Historical Return Rate", fmt_pct(hist_rate))
-    c3.metric("Last Visit", str(latest["start"]), delta=f"{latest['cities']} ({latest['main_region']})", delta_color="off")
+    c3.metric("Last Visit", str(latest["start"]), delta=f"{latest['cities']} ({latest['main_region']})",
+              delta_color="off", delta_arrow="off")
 
 # Visual split: History Table + Michigan Map
 left_col, right_col = st.columns([1.6, 1.0], gap="medium")
@@ -370,9 +400,9 @@ with left_col:
     cols = [c for c in ["start", "cities", "main_region", "shows_in_visit", "returned_12mo", "new_region"] if c in artist_visits.columns]
     hist_table = artist_visits[cols].copy()
     if "returned_12mo" in hist_table.columns:
-        hist_table["returned_12mo"] = hist_table["returned_12mo"].map({1.0: "✅ Yes", 0.0: "❌ No"}).fillna("⏳ Live")
+        hist_table["returned_12mo"] = hist_table["returned_12mo"].map({1.0: "YES", 0.0: "NO"}).fillna("⏳ Live")
     if "new_region" in hist_table.columns:
-        hist_table["new_region"] = hist_table["new_region"].map({1.0: "✅ Yes", 0.0: "Same"}).fillna("—")
+        hist_table["new_region"] = hist_table["new_region"].map({1.0: "YES", 0.0: "Same"}).fillna("—")
 
     st.dataframe(
         hist_table,
@@ -412,7 +442,20 @@ tab_touring, tab_local, tab_model, tab_sim = st.tabs([
 ])
 
 with tab_touring:
-    st.markdown("Touring acts that played Michigan in the last 12 months, ranked by chance of coming back.")
+    st.markdown(
+        "**Touring acts that played Michigan in the last 12 months and haven't been back yet, ranked by "
+        "Return Prob.** Each row is the artist's most recent Michigan visit: when it started, the cities and "
+        "main region it covered, and the artist's genre (from MusicBrainz).\n\n"
+        "- **Return Prob**: the model's predicted probability that the artist plays Michigan again within "
+        "12 months of that visit.\n"
+        "- **New Region Prob**: the model's predicted probability that, *if they come back*, their next visit "
+        "is mainly in a different region than this one.\n\n"
+        "Example: 95% Return Prob and 92% New Region Prob means the artist is very likely to return, and "
+        "probably somewhere other than the region listed. Use the filters to narrow to one region or genre; "
+        "the top 50 are shown."
+    )
+    st.caption("*The percentages are best used to rank artists against each other rather than as exact odds. "
+               "Artists drop off this list once they return, since their answer is then known.*")
     f1, f2 = st.columns(2)
     with f1:
         region_choice = st.selectbox("Region of last visit", ["All Regions"] + sorted(live_df["main_region"].dropna().unique().tolist()))
@@ -455,14 +498,10 @@ with tab_local:
     if local_df is None or len(local_df) == 0:
         st.caption("No `data/local_artists.csv` yet. Run `python run_pipeline.py`.")
     else:
-        l1, l2 = st.columns(2)
+        l1, _ = st.columns(2)
         with l1:
-            growing_only = st.toggle("Only acts playing more than last year", value=False)
-        with l2:
             local_region = st.selectbox("Played in region (last 12 months)", ["All Regions"] + REGIONS)
         local_view = local_df.copy()
-        if growing_only:
-            local_view = local_view[local_view["change_vs_prev_year"] > 0]
         if local_region != "All Regions":
             local_view = local_view[local_view["regions_last_12mo"].fillna("").str.contains(local_region, regex=False)]
         st.dataframe(
@@ -519,17 +558,16 @@ with tab_model:
     else:
         st.caption("No model info found. Run `python run_pipeline.py`.")
 
-    if registry_history:
-        st.markdown("##### Test ROC-AUC across retrains")
-        hist = pd.DataFrame([{"version": e["version"], "target": e["target"],
-                              "roc_auc": e.get("test_metrics", {}).get("roc_auc")} for e in registry_history])
-        chart = hist.pivot_table(index="version", columns="target", values="roc_auc")
-        st.line_chart(chart)
-
     st.markdown("##### Past predictions checked against what happened")
+    st.markdown(
+        "Every pipeline run saves the predictions it made that day. A prediction can only be judged once its "
+        "answer is known, so a day's predictions are checked once a full year has passed since that day. By then "
+        "every artist in that batch has either come back or not.\n\n"
+        "**Example:** on Dec 7, 2026 the model gave Artist X a 70% chance of returning within 12 months. On the "
+        "first pipeline run after Dec 7, 2027, it looks up whether X actually played Michigan again in that window."
+    )
     if monitor_df is None or len(monitor_df) == 0:
-        st.caption("No resolved predictions yet. Each run logs its predictions; once a visit's 12 months "
-                   "pass, the next run scores it here.")
+        st.caption("No predictions are old enough to check yet.")
     else:
         st.dataframe(
             monitor_df, use_container_width=True, hide_index=True,
@@ -547,21 +585,42 @@ with tab_sim:
     if "returned_12mo" not in models or "new_region" not in models:
         st.caption("Model `.joblib` files not found in `models/`.")
     else:
+        st.markdown("Describe a made-up Michigan visit and see what both models predict for it. Each input is "
+                    "one of the features the models use; hover the ⓘ next to a label for what it means. "
+                    "With **Prior Visits** set to 0 (a first visit), the history inputs are ignored.")
         with st.form("quick_sim"):
             s1, s2, s3 = st.columns(3)
             with s1:
-                prior_visits = st.number_input("Prior Visits", 0, 50, 2)
-                months_prev = st.number_input("Months Since Last", 1.0, 120.0, 12.0, step=1.0)
-                past_rate = st.slider("Past Return Rate", 0.0, 1.0, 0.5, step=0.1)
-                regions_before = st.number_input("Prior Regions", 0, 6, 1)
+                prior_visits = st.number_input(
+                    "Prior Visits", 0, 50, 2,
+                    help="How many earlier Michigan visits the artist had before this one. 0 = first time in Michigan.")
+                months_prev = st.number_input(
+                    "Months Since Last", 1.0, 120.0, 12.0, step=1.0,
+                    help="Months between the end of the artist's previous Michigan visit and the start of this one.")
+                past_rate = st.slider(
+                    "Past Return Rate", 0.0, 1.0, 0.5, step=0.1,
+                    help="Share of the artist's earlier Michigan visits after which they came back within 12 months. "
+                         "0.5 = they came back after half of them.")
+                regions_before = st.number_input(
+                    "Prior Regions", 0, 6, 1,
+                    help="How many different Michigan regions the artist played on earlier visits.")
             with s2:
-                main_region = st.selectbox("Region", REGIONS)
-                season = st.selectbox("Season", SEASONS, index=2)
-                top_genre = st.selectbox("Genre", GENRES)
-                shows_in_visit = st.number_input("Shows in Visit", 1, 10, 1)
+                main_region = st.selectbox(
+                    "Region", REGIONS, help="The region where most of this visit's shows are.")
+                season = st.selectbox(
+                    "Season", SEASONS, index=2, help="Season of the visit's first show.")
+                top_genre = st.selectbox(
+                    "Genre", GENRES,
+                    help="The artist's genre, from MusicBrainz tags. Use other/unknown if the genre isn't known.")
+                shows_in_visit = st.number_input(
+                    "Shows in Visit", 1, 10, 1,
+                    help="Michigan shows on this trip. Shows 6 days or less apart count as one visit.")
             with s3:
-                set_length = st.number_input("Songs / Show", 5, 45, 18)
-                played_venue = st.checkbox("Played Venue Before", value=False)
+                set_length = st.number_input(
+                    "Songs / Show", 5, 45, 18, help="Typical number of songs played per show on this visit.")
+                played_venue = st.checkbox(
+                    "Played Venue Before", value=False,
+                    help="Tick if the artist played at least one of this visit's venues on an earlier Michigan visit.")
 
             run_sim = st.form_submit_button("Predict", type="primary", use_container_width=True)
 
