@@ -1,6 +1,11 @@
 .env
-cache/
+__pycache__/
 mlruns/
 mlflow.db
-__pycache__/
-models/*-2*.joblib
+
+# setlist.fm pages are committed packed into cache_backup.json.gz instead (see cache_backup.py).
+# cache/musicbrainz/ and cache/geo/ are small and committed directly, so the weekly run keeps its lookups.
+cache/setlistfm/
+cache/lastfm/
+test_touring_tracker.code-workspace
+cache/.vscode/

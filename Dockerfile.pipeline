@@ -1,0 +1,23 @@
+# The weekly pipeline: pull new setlists -> rebuild -> retrain -> promotion check -> predict -> alerts.
+# GitHub Actions builds this image and runs it with the repo folder mounted at /app, so the files
+# the pipeline writes (data/, models/, cache/) land in the repo checkout and can be committed.
+#
+#   docker build -f Dockerfile.pipeline -t touring-pipeline .
+#   docker run --rm -v "$PWD:/app" -e SETLISTFM_API_KEY touring-pipeline
+FROM python:3.12-slim
+
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1 \
+    MLFLOW_DISABLE_AGENT_HINT=1 \
+    HOME=/tmp
+
+# XGBoost needs the OpenMP library, which the slim image leaves out
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY *.py ./
+
+CMD ["sh", "-c", "python cache_backup.py unpack && python run_pipeline.py"]

@@ -1,0 +1,59 @@
+# Weekly retrain. Runs the pipeline in its Docker container, then commits the new data and models
+# back to the repo. Streamlit Community Cloud redeploys the app automatically when they land.
+name: Weekly pipeline
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"    # Mondays 11:00 UTC (6-7am in Michigan)
+  workflow_dispatch:         # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write            # needed to push the results back
+
+concurrency:
+  group: weekly-pipeline     # never run two at once
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Build the pipeline image
+        run: docker build -f Dockerfile.pipeline -t touring-pipeline .
+
+      - name: Run the pipeline in the container
+        env:
+          SETLISTFM_API_KEY: ${{ secrets.SETLISTFM_API_KEY }}
+        run: |
+          docker run --rm \
+            --user "$(id -u):$(id -g)" \
+            -v "$PWD:/app" \
+            -e SETLISTFM_API_KEY \
+            touring-pipeline
+
+      - name: Save the MLflow history from this run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlflow-${{ github.run_number }}
+          path: |
+            mlflow.db
+            mlruns/
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Commit the new data and models
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ models/ cache/musicbrainz/ cache/geo/
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Weekly pipeline run $(date -u +%Y-%m-%d)"
+            git push
+          fi

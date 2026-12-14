@@ -1,5 +1,4 @@
 import json
-import math
 from pathlib import Path
 
 import joblib
@@ -49,8 +48,6 @@ DEFAULT_FEATURES = [
     "shows_in_visit",
     "set_length",
     "played_venue_before",
-    "log_listeners",
-    "plays_per_listener",
     "main_region",
     "season",
     "top_genre",
@@ -99,20 +96,24 @@ def load_data():
     local_df = pd.read_csv(local_path) if local_path.exists() else None
     monitor_path = DATA_DIR / "monitoring.csv"
     monitor_df = pd.read_csv(monitor_path) if monitor_path.exists() else None
+    alerts_path = DATA_DIR / "alerts.csv"
+    alerts_df = pd.read_csv(alerts_path) if alerts_path.exists() else None
 
-    return visits_df, live_df, shows_df, local_df, monitor_df
+    return visits_df, live_df, shows_df, local_df, monitor_df, alerts_df
 
 
 @st.cache_resource
 def load_models():
-    """Models from models/; info from the latest registry.json entry per target."""
+    """Models from models/; info from the latest *promoted* registry.json entry per target
+    (a retrain that failed the promotion check is in the history but is not the model in use)."""
     models, infos, history = {}, {}, []
     registry_path = MODELS_DIR / "registry.json"
     if registry_path.exists():
         with open(registry_path, "r", encoding="utf-8") as f:
             history = json.load(f)
         for entry in history:   # later entries overwrite earlier ones
-            infos[entry["target"]] = entry
+            if entry.get("promoted", True):
+                infos[entry["target"]] = entry
     for target in ["returned_12mo", "new_region"]:
         m_path = MODELS_DIR / f"{target}.joblib"
         i_path = MODELS_DIR / f"{target}_info.json"   # older notebook output
@@ -154,8 +155,6 @@ def describe_feature(f, v):
             "months_since_prev_visit": "First Michigan visit (no previous gap)",
             "past_return_rate": "No earlier visits to learn a return habit from",
             "set_length": "Setlist not fully logged",
-            "log_listeners": "Not found on Last.fm",
-            "plays_per_listener": "Not found on Last.fm",
         }
         return blanks.get(f, f"{f}: unknown")
     if f == "prior_mi_visits":
@@ -172,10 +171,6 @@ def describe_feature(f, v):
         return f"{v:.0f} songs per show"
     if f == "played_venue_before":
         return "Repeat booking at the same venue" if v == 1 else "New venue for this artist"
-    if f == "log_listeners":
-        return f"About {math.expm1(v):,.0f} Last.fm listeners"
-    if f == "plays_per_listener":
-        return f"{v:.0f} plays per Last.fm listener"
     return f"{f}: {v}"
 
 
@@ -243,7 +238,7 @@ def likelihood_tag(prob):
 # ---------------------------------------------------------------------------
 # Load Data & Models
 # ---------------------------------------------------------------------------
-visits_df, live_df, shows_df, local_df, monitor_df = load_data()
+visits_df, live_df, shows_df, local_df, monitor_df, alerts_df = load_data()
 models, infos, registry_history = load_models()
 directory = build_artist_directory(visits_df)
 typical = typical_visit(visits_df)
@@ -265,6 +260,13 @@ with search_col:
             default_idx = labels.index(name)
             break
     selected_label = st.selectbox("Select an artist", options=labels, index=default_idx)
+
+# Production-check banner: details are on the Model & Monitoring tab
+if alerts_df is not None and len(alerts_df) > 0:
+    n_err = int((alerts_df["level"] == "error").sum())
+    n_warn = len(alerts_df) - n_err
+    summary = f"Model health: {n_err} error(s), {n_warn} warning(s). See the **Model & Monitoring** tab."
+    (st.error if n_err else st.warning)(summary, icon="🚨" if n_err else "⚠️")
 
 selected = directory.loc[directory["label"] == selected_label].iloc[0]
 artist_key = selected["artist_key"]
@@ -482,6 +484,18 @@ with tab_local:
         )
 
 with tab_model:
+    st.markdown("##### Model health checks")
+    if alerts_df is None:
+        st.caption("No `data/alerts.csv` yet. Run `python run_pipeline.py`.")
+    elif len(alerts_df) == 0:
+        st.success("All checks passing.", icon="✅")
+    else:
+        for _, a in alerts_df.iterrows():
+            (st.error if a["level"] == "error" else st.warning)(f"**{a['target']}**: {a['message']}")
+    st.caption("Checked on every pipeline run. A model is flagged if its ROC-AUC falls below the minimum, "
+               "if a retrain was not deployed, or if the real YES rate drifts from what the model was tested on. "
+               "Thresholds are set in config.py.")
+
     rows = []
     for key, label in [("returned_12mo", "Return (12m)"), ("new_region", "New Region")]:
         info = infos.get(key)
@@ -494,7 +508,6 @@ with tab_model:
                 "Trained": info.get("trained_on", ""),
                 "ROC-AUC": tm.get("roc_auc"),
                 "Baseline ROC-AUC": bm.get("roc_auc"),
-                "ROC-AUC without Last.fm": info.get("test_auc_without_lastfm"),
                 "Precision (YES)": tm.get("precision_yes"),
                 "Recall (YES)": tm.get("recall_yes"),
                 "Test rows": tm.get("n"),
@@ -502,8 +515,7 @@ with tab_model:
     if rows:
         st.markdown("##### Current models (test set: 2023 onward)")
         st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
-        st.caption("Baseline rules: 'visited Michigan before' (return) and 'already played 2+ regions' (new region). "
-                   "'Without Last.fm' retrains with no listener features as a leakage check.")
+        st.caption("Baseline rules: 'visited Michigan before' (return) and 'already played 2+ regions' (new region).")
     else:
         st.caption("No model info found. Run `python run_pipeline.py`.")
 
@@ -523,10 +535,13 @@ with tab_model:
             monitor_df, use_container_width=True, hide_index=True,
             column_config={
                 "predicted_on": "Predicted On", "target": "Target", "n_resolved": "Resolved",
-                "accuracy": "Accuracy", "avg_predicted": "Avg Predicted", "actual_yes_rate": "Actual YES Rate",
+                "roc_auc": "ROC-AUC", "accuracy": "Accuracy", "avg_predicted": "Avg Predicted",
+                "actual_yes_rate": "Actual YES Rate",
             },
         )
-        st.caption("If Avg Predicted drifts away from Actual YES Rate, the model needs retraining.")
+        st.caption("ROC-AUC on resolved predictions should stay close to the test ROC-AUC above. "
+                   "Avg Predicted runs higher than the real rate by design (the models weight YES and NO "
+                   "equally), so watch for changes in Actual YES Rate rather than the gap.")
 
 with tab_sim:
     if "returned_12mo" not in models or "new_region" not in models:
@@ -547,8 +562,6 @@ with tab_sim:
             with s3:
                 set_length = st.number_input("Songs / Show", 5, 45, 18)
                 played_venue = st.checkbox("Played Venue Before", value=False)
-                listeners = st.number_input("Last.fm Listeners", 0, 20_000_000, 500_000, step=100_000)
-                ppl = st.number_input("Plays / Listener", 0.0, 500.0, 50.0, step=10.0)
 
             run_sim = st.form_submit_button("Predict", type="primary", use_container_width=True)
 
@@ -562,8 +575,6 @@ with tab_sim:
                 "shows_in_visit": int(shows_in_visit),
                 "set_length": float(set_length),
                 "played_venue_before": int(played_venue),
-                "log_listeners": round(math.log1p(listeners), 2) if listeners > 0 else np.nan,
-                "plays_per_listener": float(ppl) if listeners > 0 and ppl > 0 else np.nan,
                 "main_region": str(main_region),
                 "season": str(season),
                 "top_genre": str(top_genre),

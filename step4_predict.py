@@ -4,14 +4,17 @@ data/predictions_touring.csv   live touring visits with both probabilities (venu
 data/local_artists.csv         local acts ranked by recent Michigan activity (radio view)
 data/prediction_log.csv        every prediction ever made, with the run date, for monitoring
 data/monitoring.csv            predictions whose 12-month window has now closed, scored against what happened
+data/alerts.csv                problems found by the production checks (thresholds in config.py), shown in the app
 """
 import os
 import json
 import datetime
 import joblib
 import pandas as pd
+from sklearn.metrics import roc_auc_score
 
 import config
+from step3_train import load_registry, latest_promoted
 
 
 def score_live(visits):
@@ -23,7 +26,10 @@ def score_live(visits):
         if not os.path.exists(path) or len(live) == 0:
             continue
         model = joblib.load(path)
-        feats = config.NUMERIC + config.CATEGORICAL
+        # use the features the production model was trained with (it may be an older model
+        # if the latest retrain was not promoted)
+        info = latest_promoted(target)
+        feats = info["features"] if info else config.NUMERIC + config.CATEGORICAL
         live["prob_" + target] = model.predict_proba(live[feats])[:, 1].round(3)
     keep = ["artist_key", "artist_name", "visit_num", "start", "end", "cities", "venues", "main_region",
             "prior_mi_visits", "regions_played_before"] + [c for c in live.columns if c.startswith("prob_")]
@@ -97,8 +103,15 @@ def update_monitoring(predictions, visits):
     log.to_csv(log_path, index=False)
 
     # join old predictions to current labels (a visit is identified by artist + start date)
-    labels = visits[["artist_key", "start", "returned_12mo", "new_region"]]
-    joined = log.merge(labels, on=["artist_key", "start"], how="left")
+    labels = visits[["artist_key", "start", "end", "returned_12mo", "new_region"]].rename(columns={"end": "end_now"})
+    joined = log.drop(columns=["end"], errors="ignore").merge(labels, on=["artist_key", "start"], how="left")
+    # Only score a day's predictions once a full year has passed since that day, so every visit
+    # in the batch has its answer. Scoring a batch early is biased either way: a YES can be known
+    # early (the artist came back after 3 months) but a NO only when the year is up, and the
+    # visits whose year ends first are the ones that had already gone months without a return.
+    batch_complete = pd.to_datetime(joined["predicted_on"]) + pd.Timedelta(days=config.RETURN_WINDOW_DAYS) \
+        <= pd.Timestamp(config.TODAY)
+    joined = joined[batch_complete]
     rows = []
     for run_date in sorted(joined["predicted_on"].unique()):
         batch = joined[joined["predicted_on"] == run_date]
@@ -113,14 +126,58 @@ def update_monitoring(predictions, visits):
             for _, r in known.iterrows():
                 if (r[col] >= 0.5) == (r[target] == 1):
                     hits += 1
+            auc = None
+            if known[target].nunique() == 2:   # ROC-AUC needs both YES and NO answers
+                auc = round(float(roc_auc_score(known[target], known[col])), 3)
             rows.append({"predicted_on": run_date, "target": target, "n_resolved": len(known),
+                         "roc_auc": auc,
                          "accuracy": round(hits / len(known), 3),
                          "avg_predicted": round(float(known[col].mean()), 3),
                          "actual_yes_rate": round(float(known[target].mean()), 3)})
-    pd.DataFrame(rows, columns=["predicted_on", "target", "n_resolved", "accuracy",
+    pd.DataFrame(rows, columns=["predicted_on", "target", "n_resolved", "roc_auc", "accuracy",
                                 "avg_predicted", "actual_yes_rate"]).to_csv(
         os.path.join(config.DATA_DIR, "monitoring.csv"), index=False)
     print(f"  prediction log: {len(log)} rows; {len(rows)} resolved batches scored")
+    return rows
+
+
+def build_alerts(monitor_rows):
+    """Check the production models against the thresholds in config.py and write data/alerts.csv.
+    Levels: error = the model is performing badly, warning = something needs a look."""
+    registry = load_registry()
+    alerts = []
+    for target in config.TARGETS:
+        current = latest_promoted(target, registry)
+        entries = [e for e in registry if e["target"] == target]
+        if entries and entries[-1].get("promoted") is False:
+            alerts.append(("warning", target, f"Latest retrain ({entries[-1]['version']}) was not deployed: "
+                           f"{entries[-1].get('promotion_reason', '')}. The app still uses the previous model."))
+        if current:
+            auc = current["test_metrics"].get("roc_auc")
+            if auc is not None and auc < config.MIN_ROC_AUC:
+                alerts.append(("error", target, f"The production model's test ROC-AUC is {auc}, "
+                               f"below the minimum {config.MIN_ROC_AUC}."))
+
+        # most recent prediction date with enough known answers to judge
+        resolved = [r for r in monitor_rows if r["target"] == target
+                    and r["n_resolved"] >= config.MIN_RESOLVED_FOR_ALERT]
+        if not resolved:
+            continue
+        r = resolved[-1]
+        if r["roc_auc"] is not None and r["roc_auc"] < config.MIN_ROC_AUC:
+            alerts.append(("error", target, f"Predictions made on {r['predicted_on']} scored ROC-AUC {r['roc_auc']} "
+                           f"on {r['n_resolved']} visits whose answer is now known (minimum {config.MIN_ROC_AUC}). "
+                           "Retrain and check the data."))
+        if current:
+            expected = current["test_metrics"].get("yes_rate")
+            if expected is not None and abs(r["actual_yes_rate"] - expected) > config.MAX_YES_RATE_SHIFT:
+                alerts.append(("warning", target, f"The real YES rate for predictions made on {r['predicted_on']} "
+                               f"was {r['actual_yes_rate']}, but the model was tested on a YES rate of {expected}. "
+                               "Touring patterns may have changed; consider retraining."))
+    out = pd.DataFrame([{"checked_on": config.TODAY.isoformat(), "level": lvl, "target": t, "message": m}
+                        for lvl, t, m in alerts], columns=["checked_on", "level", "target", "message"])
+    out.to_csv(os.path.join(config.DATA_DIR, "alerts.csv"), index=False)
+    print(f"  alerts: {len(out)}" + "".join(f"\n    [{lvl}] {t}: {m}" for lvl, t, m in alerts))
 
 
 def run():
@@ -132,7 +189,8 @@ def run():
     local = local_summary(shows, visits)
     local.to_csv(os.path.join(config.DATA_DIR, "local_artists.csv"), index=False)
     print(f"  {len(predictions)} live touring predictions, {len(local)} local artists")
-    update_monitoring(predictions, visits)
+    monitor_rows = update_monitoring(predictions, visits)
+    build_alerts(monitor_rows)
 
 
 if __name__ == "__main__":

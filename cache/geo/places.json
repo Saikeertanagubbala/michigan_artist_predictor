@@ -1,0 +1,1494 @@
+{
+ "Acme, Michigan, USA": [
+  44.7901997,
+  -85.4610944
+ ],
+ "Ada, Michigan, USA": [
+  42.9593729,
+  -85.4961581
+ ],
+ "Adrian, Michigan, USA": [
+  41.8975152,
+  -84.0373054
+ ],
+ "Albion, Michigan, USA": [
+  42.243097,
+  -84.7530304
+ ],
+ "Alger, Michigan, USA": [
+  46.4047895,
+  -86.5280993
+ ],
+ "Allegan, Michigan, USA": [
+  42.5867203,
+  -85.8861492
+ ],
+ "Allen Park, Michigan, USA": [
+  42.2595071,
+  -83.2107671
+ ],
+ "Allendale, Michigan, USA": [
+  42.9722455,
+  -85.9536535
+ ],
+ "Alpena, Michigan, USA": [
+  45.0176181,
+  -83.6670019
+ ],
+ "Amble, Michigan, USA": [
+  43.4314174,
+  -85.3886462
+ ],
+ "Ann Arbor, Michigan, USA": [
+  42.2813722,
+  -83.7484616
+ ],
+ "Armada, Michigan, USA": [
+  42.8441964,
+  -82.8843722
+ ],
+ "Auburn Hills, Michigan, USA": [
+  42.6875323,
+  -83.2341028
+ ],
+ "Auburn, Michigan, USA": [
+  42.6875323,
+  -83.2341028
+ ],
+ "Augusta, Michigan, USA": [
+  42.3364294,
+  -85.3522219
+ ],
+ "Bad Axe, Michigan, USA": [
+  43.8020626,
+  -83.0004744
+ ],
+ "Baldwin, Michigan, USA": [
+  43.901123,
+  -85.851729
+ ],
+ "Bangor, Michigan, USA": [
+  42.3125356,
+  -86.1130794
+ ],
+ "Baroda, Michigan, USA": [
+  41.9570248,
+  -86.4843483
+ ],
+ "Battle Creek, Michigan, USA": [
+  42.3192548,
+  -85.1824269
+ ],
+ "Bay City, Michigan, USA": [
+  43.5962107,
+  -83.8881711
+ ],
+ "Bay Harbor, Michigan, USA": [
+  45.3672486,
+  -85.0190415
+ ],
+ "Beaver Island, Michigan, USA": [
+  45.6660782,
+  -85.5544216
+ ],
+ "Beaverton, Michigan, USA": [
+  43.882247,
+  -84.484732
+ ],
+ "Belding, Michigan, USA": [
+  43.09781,
+  -85.228906
+ ],
+ "Bellaire, Michigan, USA": [
+  44.9754211,
+  -85.2099992
+ ],
+ "Belleville, Michigan, USA": [
+  42.2048414,
+  -83.4852106
+ ],
+ "Belmont, Michigan, USA": [
+  43.0755822,
+  -85.6091987
+ ],
+ "Benton Harbor, Michigan, USA": [
+  42.1167065,
+  -86.4541894
+ ],
+ "Benzonia, Michigan, USA": [
+  44.621389,
+  -86.099258
+ ],
+ "Berkley, Michigan, USA": [
+  42.5030909,
+  -83.1835389
+ ],
+ "Berrien Springs, Michigan, USA": [
+  41.9464336,
+  -86.3388965
+ ],
+ "Beulah, Michigan, USA": [
+  44.631944,
+  -86.090924
+ ],
+ "Beverly Hills, Michigan, USA": [
+  42.5226219,
+  -83.241357
+ ],
+ "Big Rapids, Michigan, USA": [
+  43.698078,
+  -85.483656
+ ],
+ "Birch Run, Michigan, USA": [
+  43.250859,
+  -83.794131
+ ],
+ "Birmingham, Michigan, USA": [
+  42.5467012,
+  -83.2113192
+ ],
+ "Bloomfield Hills, Michigan, USA": [
+  42.583645,
+  -83.2454883
+ ],
+ "Boyne City, Michigan, USA": [
+  45.216675,
+  -85.013942
+ ],
+ "Boyne Falls, Michigan, USA": [
+  45.168065,
+  -84.916157
+ ],
+ "Bridgeton, Michigan, USA": [
+  43.3466855,
+  -85.9372754
+ ],
+ "Bridgman, Michigan, USA": [
+  41.9430986,
+  -86.5569659
+ ],
+ "Brighton, Michigan, USA": [
+  42.5316918,
+  -83.7846458
+ ],
+ "Brimley, Michigan, USA": [
+  46.4052986,
+  -84.5722724
+ ],
+ "Britton, Michigan, USA": [
+  41.9867114,
+  -83.8310513
+ ],
+ "Brooklyn, Michigan, USA": [
+  42.105874,
+  -84.2482819
+ ],
+ "Buchanan, Michigan, USA": [
+  41.8273815,
+  -86.3598709
+ ],
+ "Buckley, Michigan, USA": [
+  44.504447,
+  -85.677014
+ ],
+ "Burton, Michigan, USA": [
+  42.9897333,
+  -83.6335032
+ ],
+ "Byron Center, Michigan, USA": [
+  42.8122508,
+  -85.7228062
+ ],
+ "Cadillac, Michigan, USA": [
+  44.2519526,
+  -85.4011619
+ ],
+ "Caledonia, Michigan, USA": [
+  42.8121694,
+  -85.4875643
+ ],
+ "Calumet, Michigan, USA": [
+  47.2466928,
+  -88.4540297
+ ],
+ "Canton, Michigan, USA": [
+  42.3076547,
+  -83.4868961
+ ],
+ "Capac, Michigan, USA": [
+  43.0125274,
+  -82.9279881
+ ],
+ "Cedar Springs, Michigan, USA": [
+  43.22336,
+  -85.551424
+ ],
+ "Center Line, Michigan, USA": [
+  42.4850362,
+  -83.0277002
+ ],
+ "Centreville, Michigan, USA": [
+  41.9234455,
+  -85.5287424
+ ],
+ "Charlevoix, Michigan, USA": [
+  45.202075,
+  -84.9676387
+ ],
+ "Charlotte, Michigan, USA": [
+  42.5637369,
+  -84.8355792
+ ],
+ "Chassell, Michigan, USA": [
+  47.028262,
+  -88.525125
+ ],
+ "Cheboygan, Michigan, USA": [
+  45.4417481,
+  -84.4768486
+ ],
+ "Chelsea, Michigan, USA": [
+  42.3180163,
+  -84.020224
+ ],
+ "Chesaning, Michigan, USA": [
+  43.1847597,
+  -84.1149965
+ ],
+ "Chesterfield Township, Michigan, USA": [
+  42.6749681,
+  -82.7973252
+ ],
+ "City of Grand Blanc, Michigan, USA": null,
+ "City of Norton Shores, Michigan, USA": null,
+ "City of Tawas City, Michigan, USA": null,
+ "Clarkston, Michigan, USA": [
+  42.735863,
+  -83.4188304
+ ],
+ "Clawson, Michigan, USA": [
+  42.5333682,
+  -83.1463166
+ ],
+ "Clinton Township, Michigan, USA": [
+  42.5869782,
+  -82.9200047
+ ],
+ "Clinton, Michigan, USA": [
+  42.9435238,
+  -84.6125345
+ ],
+ "Clio, Michigan, USA": [
+  43.1774215,
+  -83.7346897
+ ],
+ "Clyde Township, Michigan, USA": [
+  42.6808632,
+  -83.6179998
+ ],
+ "Coldwater Township, Michigan, USA": null,
+ "Coleman, Michigan, USA": [
+  43.756695,
+  -84.585843
+ ],
+ "Commerce Township, Michigan, USA": [
+  42.5911431,
+  -83.4907721
+ ],
+ "Comstock Park, Michigan, USA": [
+  43.0342874,
+  -85.6655303
+ ],
+ "Coopersville, Michigan, USA": [
+  43.0639112,
+  -85.9347667
+ ],
+ "Copemish, Michigan, USA": [
+  44.481669,
+  -85.922581
+ ],
+ "Cross Village, Michigan, USA": [
+  45.642231,
+  -85.037561
+ ],
+ "Croswell, Michigan, USA": [
+  43.275581,
+  -82.621038
+ ],
+ "Crystal Falls, Michigan, USA": [
+  46.098007,
+  -88.334024
+ ],
+ "Crystal, Michigan, USA": [
+  46.098007,
+  -88.334024
+ ],
+ "Custer, Michigan, USA": [
+  43.951951,
+  -86.219521
+ ],
+ "DeWitt, Michigan, USA": [
+  42.8424784,
+  -84.5697965
+ ],
+ "Dearborn, Michigan, USA": [
+  42.3222599,
+  -83.1763145
+ ],
+ "Delton, Michigan, USA": [
+  42.4997581,
+  -85.4080641
+ ],
+ "Detroit, Michigan, USA": [
+  42.3315509,
+  -83.0466403
+ ],
+ "Dexter, Michigan, USA": [
+  42.3372998,
+  -83.8842
+ ],
+ "Dimondale, Michigan, USA": [
+  42.6455931,
+  -84.648949
+ ],
+ "Dorr, Michigan, USA": [
+  42.725308,
+  -85.7225259
+ ],
+ "Dowagiac, Michigan, USA": [
+  41.9824681,
+  -86.1088809
+ ],
+ "Dowling, Michigan, USA": [
+  42.5224123,
+  -85.2535475
+ ],
+ "East Lansing, Michigan, USA": [
+  42.7320307,
+  -84.4721678
+ ],
+ "East Tawas, Michigan, USA": [
+  44.279461,
+  -83.490252
+ ],
+ "Eastpointe, Michigan, USA": [
+  42.4683698,
+  -82.9554746
+ ],
+ "Eastport, Michigan, USA": [
+  45.1072257,
+  -85.3500727
+ ],
+ "Eaton Rapids, Michigan, USA": [
+  42.5092039,
+  -84.655814
+ ],
+ "Edwardsburg, Michigan, USA": [
+  41.7956038,
+  -86.0808384
+ ],
+ "Elk Rapids, Michigan, USA": [
+  44.8981582,
+  -85.4133788
+ ],
+ "Ellsworth, Michigan, USA": [
+  45.165391,
+  -85.2461821
+ ],
+ "Empire, Michigan, USA": [
+  44.811108,
+  -86.060093
+ ],
+ "Escanaba, Michigan, USA": [
+  45.7455707,
+  -87.0647434
+ ],
+ "Essexville, Michigan, USA": [
+  43.6153,
+  -83.841919
+ ],
+ "Evart, Michigan, USA": [
+  43.900575,
+  -85.258097
+ ],
+ "Farmington Hills, Michigan, USA": [
+  42.4853125,
+  -83.3771553
+ ],
+ "Farmington, Michigan, USA": [
+  42.4644795,
+  -83.3763219
+ ],
+ "Farwell, Michigan, USA": [
+  43.835025,
+  -84.866967
+ ],
+ "Fennville, Michigan, USA": [
+  42.5941052,
+  -86.1045955
+ ],
+ "Fenton, Michigan, USA": [
+  42.7978061,
+  -83.7049498
+ ],
+ "Ferndale, Michigan, USA": [
+  42.4605917,
+  -83.1346478
+ ],
+ "Flat Rock, Michigan, USA": [
+  42.0964314,
+  -83.2918744
+ ],
+ "Flint, Michigan, USA": [
+  43.0161693,
+  -83.6900211
+ ],
+ "Flushing, Michigan, USA": [
+  43.0630834,
+  -83.8510732
+ ],
+ "Fowlerville, Michigan, USA": [
+  42.6605894,
+  -84.0730142
+ ],
+ "Frankenmuth, Michigan, USA": [
+  43.3323684,
+  -83.7392288
+ ],
+ "Freeland, Michigan, USA": [
+  43.5250265,
+  -84.1227598
+ ],
+ "Fremont, Michigan, USA": [
+  43.467517,
+  -85.942001
+ ],
+ "Fruitport, Michigan, USA": [
+  43.13067,
+  -86.154682
+ ],
+ "Galesburg, Michigan, USA": [
+  42.2886529,
+  -85.418056
+ ],
+ "Galien, Michigan, USA": [
+  41.8023186,
+  -86.4984831
+ ],
+ "Garden City, Michigan, USA": [
+  42.3255929,
+  -83.3310422
+ ],
+ "Gaylord, Michigan, USA": [
+  45.027513,
+  -84.674752
+ ],
+ "Gibraltar, Michigan, USA": [
+  42.0950426,
+  -83.1896484
+ ],
+ "Gladstone, Michigan, USA": [
+  45.8457565,
+  -87.0188466
+ ],
+ "Gladwin, Michigan, USA": [
+  43.980855,
+  -84.486401
+ ],
+ "Glen Arbor, Michigan, USA": [
+  44.8977316,
+  -85.9888783
+ ],
+ "Gobles, Michigan, USA": [
+  42.3608691,
+  -85.8794636
+ ],
+ "Goodells, Michigan, USA": [
+  42.9811394,
+  -82.6657566
+ ],
+ "Gould City, Michigan, USA": [
+  46.0952654,
+  -85.6967749
+ ],
+ "Gowen, Michigan, USA": [
+  43.2516973,
+  -85.30197
+ ],
+ "Grand Haven, Michigan, USA": [
+  43.0630734,
+  -86.2283864
+ ],
+ "Grand Junction, Michigan, USA": [
+  42.4042001,
+  -86.0730823
+ ],
+ "Grand Rapids, Michigan, USA": [
+  42.9632425,
+  -85.6678639
+ ],
+ "Grandville, Michigan, USA": [
+  42.909598,
+  -85.7630956
+ ],
+ "Grass Lake, Michigan, USA": [
+  42.2508691,
+  -84.2130083
+ ],
+ "Grayling, Michigan, USA": [
+  44.661517,
+  -84.714637
+ ],
+ "Grosse Ile Township, Michigan, USA": [
+  42.1287503,
+  -83.1586016
+ ],
+ "Grosse Pointe Park, Michigan, USA": [
+  42.3816896,
+  -82.9313655
+ ],
+ "Grosse Pointe, Michigan, USA": [
+  42.3861485,
+  -82.9118591
+ ],
+ "Hamburg, Michigan, USA": [
+  42.4697222,
+  -83.8491667
+ ],
+ "Hamtramck, Michigan, USA": [
+  42.3928151,
+  -83.0496438
+ ],
+ "Hancock, Michigan, USA": [
+  47.126871,
+  -88.580956
+ ],
+ "Harbor Beach, Michigan, USA": [
+  43.8447077,
+  -82.6513942
+ ],
+ "Harbor Springs, Michigan, USA": [
+  45.431676,
+  -84.991999
+ ],
+ "Harris, Michigan, USA": [
+  45.7032234,
+  -87.3462691
+ ],
+ "Harrison Township, Michigan, USA": [
+  42.5886235,
+  -82.8217131
+ ],
+ "Harrison, Michigan, USA": [
+  44.0192188,
+  -84.7997872
+ ],
+ "Harrisville, Michigan, USA": [
+  44.656402,
+  -83.294689
+ ],
+ "Harsens Island, Michigan, USA": [
+  42.5828181,
+  -82.5934849
+ ],
+ "Hart, Michigan, USA": [
+  43.698341,
+  -86.363965
+ ],
+ "Hartford, Michigan, USA": [
+  42.2067051,
+  -86.1666876
+ ],
+ "Hastings, Michigan, USA": [
+  42.6484514,
+  -85.2895235
+ ],
+ "Hazel Park, Michigan, USA": [
+  42.4620142,
+  -83.1035688
+ ],
+ "Hell, Michigan, USA": [
+  42.4347571,
+  -83.9849477
+ ],
+ "Hersey, Michigan, USA": [
+  43.84863,
+  -85.444491
+ ],
+ "Highland Township, Michigan, USA": [
+  42.6524365,
+  -83.6250193
+ ],
+ "Hillsdale, Michigan, USA": [
+  41.8779105,
+  -84.5984396
+ ],
+ "Holland, Michigan, USA": [
+  42.7876022,
+  -86.1090828
+ ],
+ "Holly, Michigan, USA": [
+  42.7919727,
+  -83.6277255
+ ],
+ "Holt, Michigan, USA": [
+  42.6365611,
+  -84.5225315
+ ],
+ "Holton, Michigan, USA": [
+  43.4133486,
+  -86.0795043
+ ],
+ "Honor, Michigan, USA": [
+  44.6645109,
+  -86.0205245
+ ],
+ "Houghton Lake, Michigan, USA": [
+  44.314739,
+  -84.7647496
+ ],
+ "Houghton, Michigan, USA": [
+  46.8591287,
+  -88.7774734
+ ],
+ "Howell, Michigan, USA": [
+  42.6072552,
+  -83.9293952
+ ],
+ "Hudsonville, Michigan, USA": [
+  42.870889,
+  -85.865235
+ ],
+ "Ida, Michigan, USA": [
+  41.8644194,
+  -83.5908508
+ ],
+ "Imlay City, Michigan, USA": [
+  43.0247496,
+  -83.0777153
+ ],
+ "Interlochen, Michigan, USA": [
+  44.6497702,
+  -85.767847
+ ],
+ "Ionia, Michigan, USA": [
+  42.9469688,
+  -85.0713945
+ ],
+ "Iron Mountain, Michigan, USA": [
+  45.820233,
+  -88.06596
+ ],
+ "Ironwood, Michigan, USA": [
+  46.4555673,
+  -90.1684371
+ ],
+ "Ishpeming, Michigan, USA": [
+  46.488547,
+  -87.667636
+ ],
+ "Jackson, Michigan, USA": [
+  42.2416466,
+  -84.425589
+ ],
+ "Kalamazoo, Michigan, USA": [
+  42.291707,
+  -85.5872286
+ ],
+ "Kalkaska, Michigan, USA": [
+  44.6780512,
+  -85.1002509
+ ],
+ "Keego Harbor, Michigan, USA": [
+  42.6080884,
+  -83.3438248
+ ],
+ "Kentwood, Michigan, USA": [
+  42.8694731,
+  -85.6447492
+ ],
+ "Kingsford, Michigan, USA": [
+  45.794956,
+  -88.072071
+ ],
+ "Kingston, Michigan, USA": [
+  43.414467,
+  -83.185779
+ ],
+ "L Anse, Michigan, USA": [
+  46.756599,
+  -88.452909
+ ],
+ "La Salle, Michigan, USA": [
+  41.8557104,
+  -83.4767713
+ ],
+ "Lake Ann, Michigan, USA": [
+  44.723889,
+  -85.843139
+ ],
+ "Lake City, Michigan, USA": [
+  44.335287,
+  -85.215046
+ ],
+ "Lake Leelanau, Michigan, USA": [
+  44.980832,
+  -85.715085
+ ],
+ "Lake Odessa, Michigan, USA": [
+  42.7847564,
+  -85.1383367
+ ],
+ "Lake Orion, Michigan, USA": [
+  42.7844752,
+  -83.2396612
+ ],
+ "Lakeside, Michigan, USA": [
+  42.5650347,
+  -82.8390835
+ ],
+ "Lansing, Michigan, USA": [
+  42.7338254,
+  -84.5546295
+ ],
+ "Lapeer, Michigan, USA": [
+  43.0904764,
+  -83.2333705
+ ],
+ "Leonidas, Michigan, USA": [
+  42.0228261,
+  -85.3519294
+ ],
+ "Lexington, Michigan, USA": [
+  43.2681289,
+  -82.5307956
+ ],
+ "Lincoln Park, Michigan, USA": [
+  42.2505943,
+  -83.1785361
+ ],
+ "Lincoln, Michigan, USA": [
+  42.2505943,
+  -83.1785361
+ ],
+ "Linden, Michigan, USA": [
+  42.8146748,
+  -83.7821563
+ ],
+ "Little Lake, Michigan, USA": [
+  46.2888335,
+  -87.3418072
+ ],
+ "Livonia, Michigan, USA": [
+  42.36837,
+  -83.3527097
+ ],
+ "Long Lake, Michigan, USA": [
+  44.7315365,
+  -85.7553534
+ ],
+ "Lowell, Michigan, USA": [
+  42.933601,
+  -85.3418551
+ ],
+ "Ludington, Michigan, USA": [
+  43.9555406,
+  -86.4477416
+ ],
+ "Lyons, Michigan, USA": [
+  42.9819773,
+  -84.9469455
+ ],
+ "Mackinac Island, Michigan, USA": [
+  45.84907,
+  -84.6198572
+ ],
+ "Mackinaw City, Michigan, USA": [
+  45.783901,
+  -84.727828
+ ],
+ "Mackinaw Township, Michigan, USA": [
+  42.0578295,
+  -84.4321203
+ ],
+ "Macomb, Michigan, USA": [
+  42.6741189,
+  -82.902901
+ ],
+ "Madison Heights, Michigan, USA": [
+  42.4858692,
+  -83.1052028
+ ],
+ "Mancelona, Michigan, USA": [
+  44.902229,
+  -85.060885
+ ],
+ "Manchester, Michigan, USA": [
+  42.1503178,
+  -84.0377231
+ ],
+ "Manistee, Michigan, USA": [
+  44.3308044,
+  -86.0262043
+ ],
+ "Manistique, Michigan, USA": [
+  45.95779,
+  -86.246419
+ ],
+ "Marine City, Michigan, USA": [
+  42.7190045,
+  -82.4941921
+ ],
+ "Marne, Michigan, USA": [
+  43.0354509,
+  -85.8277515
+ ],
+ "Marquette, Michigan, USA": [
+  46.4481521,
+  -87.6305899
+ ],
+ "Marshall Township, Michigan, USA": null,
+ "Marshall, Michigan, USA": [
+  42.2721367,
+  -84.9642008
+ ],
+ "Martin, Michigan, USA": [
+  42.5369783,
+  -85.6416846
+ ],
+ "Marysville, Michigan, USA": [
+  42.9108647,
+  -82.4861734
+ ],
+ "Mason, Michigan, USA": [
+  43.9778831,
+  -86.246291
+ ],
+ "Mattawan, Michigan, USA": [
+  42.2094839,
+  -85.784453
+ ],
+ "Mears, Michigan, USA": [
+  43.6819514,
+  -86.4197997
+ ],
+ "Melvindale, Michigan, USA": [
+  42.2825383,
+  -83.175203
+ ],
+ "Memphis, Michigan, USA": [
+  42.8964179,
+  -82.7688135
+ ],
+ "Mendon, Michigan, USA": [
+  42.0064378,
+  -85.4499887
+ ],
+ "Metamora, Michigan, USA": [
+  42.9414173,
+  -83.2891092
+ ],
+ "Michigan Center, Michigan, USA": [
+  42.2330918,
+  -84.3271772
+ ],
+ "Midland, Michigan, USA": [
+  43.6155825,
+  -84.2472117
+ ],
+ "Milford, Michigan, USA": [
+  42.5917805,
+  -83.6000696
+ ],
+ "Mio, Michigan, USA": [
+  44.652236,
+  -84.129728
+ ],
+ "Mohawk, Michigan, USA": [
+  47.3037547,
+  -88.3650984
+ ],
+ "Monroe Township, Michigan, USA": [
+  41.8961203,
+  -83.4327289
+ ],
+ "Monroe, Michigan, USA": [
+  41.9153358,
+  -83.5135665
+ ],
+ "Montague, Michigan, USA": [
+  43.416677,
+  -86.357013
+ ],
+ "Morenci, Michigan, USA": [
+  41.7195109,
+  -84.2173964
+ ],
+ "Mount Clemens, Michigan, USA": [
+  42.5972563,
+  -82.8779754
+ ],
+ "Mount Morris, Michigan, USA": [
+  43.118637,
+  -83.694958
+ ],
+ "Mount Pleasant, Michigan, USA": [
+  43.597646,
+  -84.7668495
+ ],
+ "Munising, Michigan, USA": [
+  46.4100035,
+  -86.6494698
+ ],
+ "Muskegon Heights, Michigan, USA": [
+  43.201126,
+  -86.238946
+ ],
+ "Muskegon, Michigan, USA": [
+  43.2484584,
+  -86.129351
+ ],
+ "Nahma, Michigan, USA": [
+  45.84164,
+  -86.66403
+ ],
+ "Napoleon Township, Michigan, USA": null,
+ "Nashville, Michigan, USA": [
+  42.6028137,
+  -85.0930536
+ ],
+ "Negaunee, Michigan, USA": [
+  46.499102,
+  -87.611803
+ ],
+ "New Baltimore, Michigan, USA": [
+  42.6811436,
+  -82.7368616
+ ],
+ "New Buffalo, Michigan, USA": [
+  41.7952562,
+  -86.7444526
+ ],
+ "New Era, Michigan, USA": [
+  43.559176,
+  -86.345628
+ ],
+ "New Hudson, Michigan, USA": [
+  42.511726,
+  -83.6156648
+ ],
+ "Newport, Michigan, USA": [
+  42.0022672,
+  -83.3085419
+ ],
+ "Niles, Michigan, USA": [
+  41.8297694,
+  -86.2541768
+ ],
+ "Northport, Michigan, USA": [
+  45.131388,
+  -85.616751
+ ],
+ "Northville, Michigan, USA": [
+  42.4310816,
+  -83.4832339
+ ],
+ "Norway, Michigan, USA": [
+  45.786902,
+  -87.903736
+ ],
+ "Novi, Michigan, USA": [
+  42.48059,
+  -83.4754913
+ ],
+ "Oak Park, Michigan, USA": [
+  42.4595317,
+  -83.1821445
+ ],
+ "Okemos, Michigan, USA": [
+  42.7221021,
+  -84.4275259
+ ],
+ "Omer, Michigan, USA": [
+  44.04752,
+  -83.854433
+ ],
+ "Onsted, Michigan, USA": [
+  42.0061554,
+  -84.1899443
+ ],
+ "Ontonagon, Michigan, USA": [
+  46.6471877,
+  -89.3293792
+ ],
+ "Orchard Lake, Michigan, USA": [
+  42.581177,
+  -83.3580065
+ ],
+ "Oscoda, Michigan, USA": [
+  44.6789109,
+  -84.1467693
+ ],
+ "Otsego, Michigan, USA": [
+  45.0244123,
+  -84.6136788
+ ],
+ "Ottawa Lake, Michigan, USA": [
+  41.7641517,
+  -83.7493869
+ ],
+ "Owosso, Michigan, USA": [
+  42.9975968,
+  -84.1720541
+ ],
+ "Oxford, Michigan, USA": [
+  42.8247524,
+  -83.2646624
+ ],
+ "Parchment, Michigan, USA": [
+  42.3280952,
+  -85.5697296
+ ],
+ "Parma, Michigan, USA": [
+  42.2583711,
+  -84.5996885
+ ],
+ "Paw Paw, Michigan, USA": [
+  42.2178171,
+  -85.8911246
+ ],
+ "Pentwater, Michigan, USA": [
+  43.7817341,
+  -86.4331053
+ ],
+ "Peshawbestown, Michigan, USA": [
+  45.0241663,
+  -85.6009163
+ ],
+ "Petersburg, Michigan, USA": [
+  41.9011578,
+  -83.7149383
+ ],
+ "Petoskey, Michigan, USA": [
+  45.373343,
+  -84.95533
+ ],
+ "Plainwell, Michigan, USA": [
+  42.4426144,
+  -85.6417645
+ ],
+ "Pleasant Lake, Michigan, USA": [
+  42.3800359,
+  -84.3491296
+ ],
+ "Pleasant Ridge, Michigan, USA": [
+  42.471147,
+  -83.1421482
+ ],
+ "Plymouth, Michigan, USA": [
+  42.3712,
+  -83.4675021
+ ],
+ "Pontiac, Michigan, USA": [
+  42.6389216,
+  -83.2910468
+ ],
+ "Port Huron, Michigan, USA": [
+  42.9760854,
+  -82.4333742
+ ],
+ "Port Sanilac, Michigan, USA": [
+  43.430858,
+  -82.542424
+ ],
+ "Portage, Michigan, USA": [
+  42.2011538,
+  -85.5800022
+ ],
+ "Potterville, Michigan, USA": [
+  42.629203,
+  -84.738874
+ ],
+ "Prudenville, Michigan, USA": [
+  44.2983513,
+  -84.6519671
+ ],
+ "Rapid City, Michigan, USA": [
+  44.8344485,
+  -85.282562
+ ],
+ "Redford Township, Michigan, USA": [
+  42.3945469,
+  -83.2953927
+ ],
+ "Redford, Michigan, USA": [
+  42.3945469,
+  -83.2953927
+ ],
+ "Remus, Michigan, USA": [
+  43.5966952,
+  -85.1447524
+ ],
+ "Republic, Michigan, USA": [
+  46.3907435,
+  -87.9918865
+ ],
+ "Richland Township, Michigan, USA": [
+  42.4011496,
+  -85.4969524
+ ],
+ "Richland, Michigan, USA": [
+  42.3761504,
+  -85.4550054
+ ],
+ "Richmond, Michigan, USA": [
+  42.8091969,
+  -82.7557554
+ ],
+ "River Rouge, Michigan, USA": [
+  42.2729262,
+  -83.1352891
+ ],
+ "Riverview, Michigan, USA": [
+  42.1742073,
+  -83.1793697
+ ],
+ "Rochester Hills, Michigan, USA": [
+  42.6583661,
+  -83.1499322
+ ],
+ "Rochester, Michigan, USA": [
+  42.680588,
+  -83.1338214
+ ],
+ "Rock, Michigan, USA": [
+  42.0964314,
+  -83.2918744
+ ],
+ "Rockford, Michigan, USA": [
+  43.119721,
+  -85.559604
+ ],
+ "Romeo, Michigan, USA": [
+  42.802808,
+  -83.0129874
+ ],
+ "Romulus, Michigan, USA": [
+  42.2222614,
+  -83.3965995
+ ],
+ "Roscommon, Michigan, USA": [
+  44.49835,
+  -84.591968
+ ],
+ "Rose City, Michigan, USA": [
+  44.4214456,
+  -84.1163896
+ ],
+ "Roseville, Michigan, USA": [
+  42.4972583,
+  -82.9371409
+ ],
+ "Rothbury, Michigan, USA": [
+  43.507232,
+  -86.347572
+ ],
+ "Royal Oak, Michigan, USA": [
+  42.4894801,
+  -83.1446485
+ ],
+ "Ruth, Michigan, USA": [
+  43.7152941,
+  -82.7402112
+ ],
+ "Saganing, Michigan, USA": [
+  43.9289095,
+  -83.9102658
+ ],
+ "Saginaw, Michigan, USA": [
+  43.4200387,
+  -83.9490365
+ ],
+ "Saint Clair, Michigan, USA": [
+  42.9426715,
+  -82.6283554
+ ],
+ "Saint Ignace, Michigan, USA": [
+  45.8686681,
+  -84.7278146
+ ],
+ "Saint Johns, Michigan, USA": [
+  43.000928,
+  -84.5585098
+ ],
+ "Saint Louis, Michigan, USA": [
+  43.4083637,
+  -84.6066704
+ ],
+ "Sandusky, Michigan, USA": [
+  43.420299,
+  -82.829657
+ ],
+ "Saugatuck, Michigan, USA": [
+  42.6549244,
+  -86.2040552
+ ],
+ "Sault Ste. Marie, Michigan, USA": [
+  46.4976734,
+  -84.3476583
+ ],
+ "Sawyer, Michigan, USA": [
+  46.3529395,
+  -87.3915661
+ ],
+ "Scottville, Michigan, USA": [
+  43.954728,
+  -86.280079
+ ],
+ "Shelby Township, Michigan, USA": [
+  42.6696409,
+  -83.0338011
+ ],
+ "Shelbyville, Michigan, USA": [
+  42.5941998,
+  -85.6372414
+ ],
+ "Shepherd, Michigan, USA": [
+  43.524475,
+  -84.694733
+ ],
+ "South Haven, Michigan, USA": [
+  42.4030865,
+  -86.2736407
+ ],
+ "South Lyon, Michigan, USA": [
+  42.4606345,
+  -83.6514547
+ ],
+ "Southfield, Michigan, USA": [
+  42.4733689,
+  -83.2218731
+ ],
+ "Southgate, Michigan, USA": [
+  42.2037103,
+  -83.2067556
+ ],
+ "Sparta, Michigan, USA": [
+  43.160858,
+  -85.710039
+ ],
+ "Spring Arbor, Michigan, USA": [
+  42.203464,
+  -84.5503757
+ ],
+ "Spring Lake, Michigan, USA": [
+  43.076963,
+  -86.196997
+ ],
+ "Springfield, Michigan, USA": [
+  42.3264298,
+  -85.2391614
+ ],
+ "St. Clair Shores, Michigan, USA": [
+  42.4969652,
+  -82.8890965
+ ],
+ "St. Joseph, Michigan, USA": [
+  41.9031963,
+  -85.5356726
+ ],
+ "Stanton, Michigan, USA": [
+  43.292532,
+  -85.081407
+ ],
+ "Sterling Heights, Michigan, USA": [
+  42.5803122,
+  -83.0302033
+ ],
+ "Stockbridge, Michigan, USA": [
+  42.4511466,
+  -84.1805146
+ ],
+ "Sturgis, Michigan, USA": [
+  41.799217,
+  -85.4191482
+ ],
+ "Suttons Bay, Michigan, USA": [
+  44.9763817,
+  -85.6511429
+ ],
+ "Swartz Creek, Michigan, USA": [
+  42.9572508,
+  -83.8305144
+ ],
+ "Taylor, Michigan, USA": [
+  42.240872,
+  -83.2696509
+ ],
+ "Tecumseh, Michigan, USA": [
+  42.0039331,
+  -83.9449417
+ ],
+ "Temperance, Michigan, USA": [
+  41.7793725,
+  -83.5689377
+ ],
+ "Three Oaks, Michigan, USA": [
+  41.7986545,
+  -86.6105778
+ ],
+ "Three Rivers, Michigan, USA": [
+  41.9442722,
+  -85.6346222
+ ],
+ "Traverse City, Michigan, USA": [
+  44.7606481,
+  -85.6165976
+ ],
+ "Trenton, Michigan, USA": [
+  42.1406552,
+  -83.1800544
+ ],
+ "Troy, Michigan, USA": [
+  42.6055893,
+  -83.1499304
+ ],
+ "Trufant, Michigan, USA": [
+  43.3139184,
+  -85.3544742
+ ],
+ "University Center, Michigan, USA": null,
+ "Utica, Michigan, USA": [
+  42.6261446,
+  -83.0335384
+ ],
+ "Van Buren Township, Michigan, USA": [
+  42.2207982,
+  -83.4841464
+ ],
+ "Vassar, Michigan, USA": [
+  43.3720639,
+  -83.5834489
+ ],
+ "Vicksburg, Michigan, USA": [
+  42.1200456,
+  -85.532775
+ ],
+ "Village of Fowler, Michigan, USA": null,
+ "Wakefield, Michigan, USA": [
+  46.476545,
+  -89.941003
+ ],
+ "Walled Lake, Michigan, USA": [
+  42.537811,
+  -83.4810481
+ ],
+ "Warren, Michigan, USA": [
+  42.4932575,
+  -83.0062746
+ ],
+ "Waterford, Michigan, USA": [
+  42.6706391,
+  -83.3896241
+ ],
+ "Watersmeet, Michigan, USA": [
+  46.267726,
+  -89.177918
+ ],
+ "Watervliet, Michigan, USA": [
+  42.1867052,
+  -86.2605776
+ ],
+ "Wayland, Michigan, USA": [
+  42.6745321,
+  -85.6457663
+ ],
+ "Wayne, Michigan, USA": [
+  42.2682408,
+  -83.2844172
+ ],
+ "Wellston, Michigan, USA": [
+  44.2169505,
+  -85.9578528
+ ],
+ "West Bloomfield Township, Michigan, USA": [
+  42.5684073,
+  -83.3740333
+ ],
+ "West Branch, Michigan, USA": [
+  44.276408,
+  -84.238613
+ ],
+ "West Olive, Michigan, USA": [
+  42.921341,
+  -86.1471466
+ ],
+ "Westland, Michigan, USA": [
+  42.3238056,
+  -83.4005321
+ ],
+ "Westphalia, Michigan, USA": [
+  42.9294782,
+  -84.798605
+ ],
+ "Wheeler Township, Michigan, USA": [
+  43.4128067,
+  -84.4377735
+ ],
+ "White Cloud, Michigan, USA": [
+  43.550297,
+  -85.771997
+ ],
+ "White Lake Township, Michigan, USA": [
+  42.6555688,
+  -83.5007875
+ ],
+ "White Lake, Michigan, USA": [
+  42.6555688,
+  -83.5007875
+ ],
+ "Whitehall, Michigan, USA": [
+  43.410011,
+  -86.348679
+ ],
+ "Williamsburg, Michigan, USA": [
+  44.773614,
+  -85.4039557
+ ],
+ "Willis, Michigan, USA": [
+  42.1583742,
+  -83.5579923
+ ],
+ "Wixom, Michigan, USA": [
+  42.5246873,
+  -83.5363637
+ ],
+ "Wolverine, Michigan, USA": [
+  45.273346,
+  -84.604476
+ ],
+ "Woodhaven, Michigan, USA": [
+  42.1370519,
+  -83.2451066
+ ],
+ "Wyandotte, Michigan, USA": [
+  42.200409,
+  -83.1506436
+ ],
+ "Wyoming, Michigan, USA": [
+  42.9132581,
+  -85.7057035
+ ],
+ "Yale, Michigan, USA": [
+  43.130026,
+  -82.798263
+ ],
+ "Ypsilanti, Michigan, USA": [
+  42.241051,
+  -83.6117646
+ ],
+ "Zeeland, Michigan, USA": [
+  42.8123375,
+  -86.0165267
+ ]
+}

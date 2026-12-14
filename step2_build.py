@@ -6,15 +6,18 @@ windows are picked up automatically.
 """
 import os
 import json
-import math
 import datetime
 import statistics
+import time
+import functools
 from collections import Counter
 
 import pandas as pd
+from geopy.distance import geodesic
+from geopy.geocoders import Photon
 
 import config
-from step1_pull import load_all_setlists, LASTFM_CACHE
+from step1_pull import load_all_setlists, MB_CACHE
 
 
 # ---------- shows ----------
@@ -34,41 +37,122 @@ def count_songs(setlist):
     return n
 
 
-CENTERS = {
-    "ann_arbor": (42.2808, -83.7430),
-    "lansing": (42.7325, -84.5555),
-    "detroit": (42.3314, -83.0458),
-    "grand_rapids": (42.9634, -85.6681),
-}
+# Region name -> (place geopy looks up, radius in miles). Checked in this order, so a city
+# within 12 miles of Ann Arbor is "Ann Arbor" even though it is also within 40 of Detroit.
+REGION_CENTERS = [
+    ("Ann Arbor", "Ann Arbor, Michigan, USA", 12),
+    ("Lansing", "Lansing, Michigan, USA", 15),
+    ("Metro Detroit", "Detroit, Michigan, USA", 40),
+    ("West MI & Grand Rapids", "Grand Rapids, Michigan, USA", 65),
+]
+NORTHERN_MI_LATITUDE = 44.0   # north of this line (roughly Bay City to Ludington) = Northern MI
+REGIONS = [r[0] for r in REGION_CENTERS] + ["Northern MI", "Other MI", "Unknown"]
+GEO_CACHE = os.path.join(config.CACHE_DIR, "geo", "places.json")
 
 
-def miles_between(lat1, lon1, lat2, lon2):
-    r = 3958.8
-    p1 = math.radians(lat1)
-    p2 = math.radians(lat2)
-    dp = math.radians(lat2 - lat1)
-    dl = math.radians(lon2 - lon1)
-    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
-    return 2 * r * math.asin(math.sqrt(a))
+def place_name(city):
+    return f"{city}, Michigan, USA"
+
+
+MICHIGAN_BOX = [(41.69, -90.42), (48.31, -82.12)]   # only accept results inside Michigan
+
+
+def lookup_place(geocoder, place):
+    """One geopy lookup. Returns the location, or None if no town/city in Michigan matches."""
+    loc = geocoder.geocode(place, timeout=30, osm_tag="place", bbox=MICHIGAN_BOX)
+    if loc is None or loc.raw.get("properties", {}).get("state") not in ("Michigan", "MI"):
+        return None
+    return loc
+
+
+def geocode_places(places):
+    """{place: (lat, lon) or None} from geopy, using the Photon service (OpenStreetMap data).
+    Each place is looked up once, then read from the cache; new cities in later runs are
+    looked up as they appear."""
+    cache = {}
+    if os.path.exists(GEO_CACHE):
+        with open(GEO_CACHE) as f:
+            cache = json.load(f)
+    missing = sorted(set(p for p in places if p not in cache))
+    if missing:
+        print(f"  geopy: looking up {len(missing)} new places (about {len(missing)} seconds)")
+        geocoder = Photon(user_agent=config.APP_USER_AGENT)
+        os.makedirs(os.path.dirname(GEO_CACHE), exist_ok=True)
+        for i, place in enumerate(missing, 1):
+            loc = None
+            for attempt in range(4):
+                try:
+                    loc = lookup_place(geocoder, place)
+                    break
+                except Exception as e:   # network hiccup or rate limit: wait and retry
+                    wait = 30 * (attempt + 1)
+                    print(f"  geopy error for {place}: {e} - waiting {wait}s")
+                    time.sleep(wait)
+            else:
+                time.sleep(1.1)
+                continue   # never answered: not cached, retried next run
+            cache[place] = [loc.latitude, loc.longitude] if loc else None
+            time.sleep(1.1)   # stay polite to the free service: about 1 request per second
+            if i % 50 == 0:
+                with open(GEO_CACHE, "w") as f:
+                    json.dump(cache, f, indent=1)
+        with open(GEO_CACHE, "w") as f:
+            json.dump(cache, f, indent=1)
+    return {p: (tuple(cache[p]) if cache.get(p) else None) for p in places}
+
+
+@functools.lru_cache(maxsize=None)
+def region_centers():
+    """Center point of each region, geocoded by geopy."""
+    found = geocode_places([place for _, place, _ in REGION_CENTERS])
+    for place, coords in found.items():
+        if coords is None:
+            raise ValueError(f"geopy could not find {place}")
+    return {name: (found[place], radius) for name, place, radius in REGION_CENTERS}
 
 
 def region_for(lat, lon):
     if lat is None or lon is None:
         return "Unknown"
-    if miles_between(lat, lon, *CENTERS["ann_arbor"]) <= 12:
-        return "Ann Arbor"
-    if miles_between(lat, lon, *CENTERS["lansing"]) <= 15:
-        return "Lansing"
-    if miles_between(lat, lon, *CENTERS["detroit"]) <= 40:
-        return "Metro Detroit"
-    if miles_between(lat, lon, *CENTERS["grand_rapids"]) <= 50:
-        return "West MI & Grand Rapids"
-    if lat >= 44.0:
+    for name, (center, radius) in region_centers().items():
+        if geodesic((lat, lon), center).miles <= radius:
+            return name
+    if lat >= NORTHERN_MI_LATITUDE:
         return "Northern MI"
     return "Other MI"
 
 
+def print_region_cities(shows, out_path=os.path.join(config.DATA_DIR, "region_cities.csv")):
+    """Print every city in each region (with its show count) and save the same list as a CSV."""
+    by_region = {}
+    source = {}
+    for sh in shows:
+        by_region.setdefault(sh["region"], Counter())[sh["city"]] += 1
+        source[sh["city"]] = sh["coords_from"]
+    rows = []
+    for region in REGIONS:
+        cities = sorted(by_region.get(region, Counter()).items(), key=lambda kv: (-kv[1], kv[0]))
+        print()
+        print(f"{region}: {len(cities)} cities, {sum(n for _, n in cities)} shows")
+        for city, n in cities:
+            flag = "" if source[city] == "geopy" else "   <- geopy couldn't find it, used setlist.fm coords"
+            print(f"    {city} ({n}){flag}")
+            rows.append({"region": region, "city": city, "shows": n, "coords_from": source[city]})
+    pd.DataFrame(rows).to_csv(out_path, index=False)
+    print()
+    print(f"Saved to {out_path}")
+
+
 def build_shows(raw_setlists):
+    # Locate every city by name with geopy. setlist.fm's own coordinates are sometimes far off
+    # (it put Wyandotte in the Upper Peninsula), so they are only a fallback.
+    city_names = set()
+    for s in raw_setlists:
+        city = s.get("venue", {}).get("city", {})
+        if city.get("stateCode") == "MI" and city.get("name"):
+            city_names.add(city["name"])
+    city_coords = geocode_places([place_name(c) for c in city_names])
+
     shows = []
     seen_ids = set()
     for s in raw_setlists:
@@ -79,7 +163,8 @@ def build_shows(raw_setlists):
         city = venue.get("city", {})
         if city.get("stateCode") != "MI":
             continue
-        coords = city.get("coords", {})
+        found = city_coords.get(place_name(city.get("name", "")))
+        lat, lon = found if found else (city.get("coords", {}).get("lat"), city.get("coords", {}).get("long"))
         artist = s["artist"]
         mbid = artist.get("mbid") or ""
         shows.append({
@@ -93,9 +178,10 @@ def build_shows(raw_setlists):
             "venue_id": venue.get("id", ""),
             "venue_name": venue.get("name", ""),
             "city": city.get("name", ""),
-            "lat": coords.get("lat"),
-            "lon": coords.get("long"),
-            "region": region_for(coords.get("lat"), coords.get("long")),
+            "lat": lat,
+            "lon": lon,
+            "coords_from": "geopy" if found else "setlist.fm",
+            "region": region_for(lat, lon),
             "n_songs": count_songs(s),
         })
     return shows
@@ -184,14 +270,9 @@ def build_visits(shows):
 
 # ---------- local-act flag ----------
 
-def find_local_artists(shows_by_artist, artist_info):
+def find_local_artists(shows_by_artist):
     local_reason = {}
     for artist_key, artist_shows in shows_by_artist.items():
-        reasons = []
-        for t in artist_info.get(artist_key, {}).get("tags", []):
-            if t in config.LOCAL_TAGS:   # exact match, so "detroit techno" doesn't count
-                reasons.append("tag: " + t)
-                break
         dates = [sh["date"] for sh in artist_shows]   # already sorted
         busiest = 0
         first = 0
@@ -201,9 +282,7 @@ def find_local_artists(shows_by_artist, artist_info):
             if last - first + 1 > busiest:
                 busiest = last - first + 1
         if busiest >= config.LOCAL_SHOWS_IN_12_MONTHS:
-            reasons.append(f"{busiest} MI shows in 12 months")
-        if reasons:
-            local_reason[artist_key] = ", ".join(reasons)
+            local_reason[artist_key] = f"{busiest} MI shows in 12 months"
     return local_reason
 
 
@@ -251,10 +330,8 @@ def split_for(v):
 def build_rows(visits_by_artist, artist_info, local_reason):
     rows = []
     for artist_key, visit_list in visits_by_artist.items():
-        info = artist_info.get(artist_key, {})
-        listeners = info.get("listeners")
-        playcount = info.get("playcount")
-        genre = genre_bucket(info.get("tags", []))
+        # genre comes from this exact MusicBrainz ID's tags, never from a same-name artist
+        genre = genre_bucket(artist_info.get(artist_key, {}).get("tags", []))
         for i, v in enumerate(visit_list):
             prior = visit_list[:i]   # only earlier visits feed features
             months_since = None
@@ -295,8 +372,6 @@ def build_rows(visits_by_artist, artist_info, local_reason):
                 "set_length": v["set_length"],
                 "played_venue_before": played_before,
                 "season": SEASON_OF_MONTH[v["start"].month],
-                "log_listeners": round(math.log1p(listeners), 2) if listeners else None,
-                "plays_per_listener": round(playcount / listeners, 1) if listeners and playcount else None,
                 "top_genre": genre,
             })
     return rows
@@ -328,12 +403,12 @@ def run():
     check_name_collisions(shows)
 
     artist_info = {}
-    if os.path.exists(LASTFM_CACHE):
-        with open(LASTFM_CACHE) as f:
+    if os.path.exists(MB_CACHE):
+        with open(MB_CACHE) as f:
             artist_info = json.load(f)
 
     shows_by_artist, visits_by_artist = build_visits(shows)
-    local_reason = find_local_artists(shows_by_artist, artist_info)
+    local_reason = find_local_artists(shows_by_artist)
     rows = build_rows(visits_by_artist, artist_info, local_reason)
     run_checks(visits_by_artist, rows)
 
@@ -346,4 +421,8 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+    if "--regions" in sys.argv:
+        print_region_cities(build_shows(load_all_setlists()))
+    else:
+        run()

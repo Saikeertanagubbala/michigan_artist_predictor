@@ -1,0 +1,380 @@
+region,city,shows,coords_from
+Ann Arbor,Ann Arbor,2307,geopy
+Ann Arbor,Ypsilanti,350,geopy
+Ann Arbor,Dexter,3,geopy
+Lansing,Lansing,1406,geopy
+Lansing,East Lansing,157,geopy
+Lansing,Okemos,23,geopy
+Lansing,Dimondale,3,geopy
+Lansing,Clinton,1,geopy
+Lansing,DeWitt,1,geopy
+Lansing,Holt,1,geopy
+Lansing,Potterville,1,geopy
+Metro Detroit,Detroit,16540,geopy
+Metro Detroit,Hamtramck,2992,geopy
+Metro Detroit,Pontiac,2079,geopy
+Metro Detroit,Ferndale,2010,geopy
+Metro Detroit,Clarkston,1737,geopy
+Metro Detroit,Royal Oak,1581,geopy
+Metro Detroit,Westland,958,geopy
+Metro Detroit,Sterling Heights,883,geopy
+Metro Detroit,Auburn Hills,809,geopy
+Metro Detroit,Rochester Hills,440,geopy
+Metro Detroit,Chesterfield Township,393,geopy
+Metro Detroit,Wyandotte,231,geopy
+Metro Detroit,Warren,196,geopy
+Metro Detroit,Clinton Township,157,geopy
+Metro Detroit,Lake Orion,150,geopy
+Metro Detroit,Mount Clemens,97,geopy
+Metro Detroit,Dearborn,89,geopy
+Metro Detroit,Melvindale,74,geopy
+Metro Detroit,Livonia,61,geopy
+Metro Detroit,Taylor,61,geopy
+Metro Detroit,Woodhaven,57,geopy
+Metro Detroit,Berkley,56,geopy
+Metro Detroit,Plymouth,55,geopy
+Metro Detroit,Monroe,53,geopy
+Metro Detroit,Shelby Township,33,geopy
+Metro Detroit,Grosse Pointe,28,geopy
+Metro Detroit,Rochester,25,geopy
+Metro Detroit,Farmington Hills,23,geopy
+Metro Detroit,Milford,23,geopy
+Metro Detroit,Canton,22,geopy
+Metro Detroit,Hazel Park,21,geopy
+Metro Detroit,Van Buren Township,21,geopy
+Metro Detroit,Lincoln Park,20,geopy
+Metro Detroit,Novi,20,geopy
+Metro Detroit,Waterford,19,geopy
+Metro Detroit,Wayne,18,geopy
+Metro Detroit,St. Clair Shores,16,geopy
+Metro Detroit,Northville,14,geopy
+Metro Detroit,Riverview,12,geopy
+Metro Detroit,New Hudson,11,geopy
+Metro Detroit,Trenton,11,geopy
+Metro Detroit,Harrison Township,10,geopy
+Metro Detroit,Monroe Township,10,geopy
+Metro Detroit,Southfield,10,geopy
+Metro Detroit,Southgate,10,geopy
+Metro Detroit,Troy,10,geopy
+Metro Detroit,Utica,10,geopy
+Metro Detroit,Allen Park,9,geopy
+Metro Detroit,Commerce Township,9,geopy
+Metro Detroit,Highland Township,9,geopy
+Metro Detroit,Romeo,8,geopy
+Metro Detroit,Auburn,7,geopy
+Metro Detroit,Oxford,7,geopy
+Metro Detroit,Roseville,7,geopy
+Metro Detroit,Farmington,6,geopy
+Metro Detroit,Redford,6,geopy
+Metro Detroit,Wixom,6,geopy
+Metro Detroit,Eastpointe,5,geopy
+Metro Detroit,South Lyon,5,geopy
+Metro Detroit,Birmingham,4,geopy
+Metro Detroit,Bloomfield Hills,4,geopy
+Metro Detroit,Garden City,4,geopy
+Metro Detroit,Marine City,4,geopy
+Metro Detroit,Oak Park,4,geopy
+Metro Detroit,West Bloomfield Township,4,geopy
+Metro Detroit,Armada,3,geopy
+Metro Detroit,Clawson,3,geopy
+Metro Detroit,Flat Rock,3,geopy
+Metro Detroit,Macomb,3,geopy
+Metro Detroit,Rock,3,geopy
+Metro Detroit,Belleville,2,geopy
+Metro Detroit,Center Line,2,geopy
+Metro Detroit,Clyde Township,2,geopy
+Metro Detroit,La Salle,2,geopy
+Metro Detroit,Madison Heights,2,geopy
+Metro Detroit,New Baltimore,2,geopy
+Metro Detroit,Redford Township,2,geopy
+Metro Detroit,Romulus,2,geopy
+Metro Detroit,White Lake,2,geopy
+Metro Detroit,Willis,2,geopy
+Metro Detroit,Beverly Hills,1,geopy
+Metro Detroit,Gibraltar,1,geopy
+Metro Detroit,Grosse Ile Township,1,geopy
+Metro Detroit,Grosse Pointe Park,1,geopy
+Metro Detroit,Harsens Island,1,geopy
+Metro Detroit,Keego Harbor,1,geopy
+Metro Detroit,Lakeside,1,geopy
+Metro Detroit,Lincoln,1,geopy
+Metro Detroit,Newport,1,geopy
+Metro Detroit,Orchard Lake,1,geopy
+Metro Detroit,Pleasant Ridge,1,geopy
+Metro Detroit,Richmond,1,geopy
+Metro Detroit,River Rouge,1,geopy
+Metro Detroit,Walled Lake,1,geopy
+Metro Detroit,White Lake Township,1,geopy
+West MI & Grand Rapids,Grand Rapids,7793,geopy
+West MI & Grand Rapids,Kalamazoo,1582,geopy
+West MI & Grand Rapids,Rothbury,1231,geopy
+West MI & Grand Rapids,Mount Pleasant,678,geopy
+West MI & Grand Rapids,Battle Creek,581,geopy
+West MI & Grand Rapids,Muskegon,375,geopy
+West MI & Grand Rapids,Holland,119,geopy
+West MI & Grand Rapids,Paw Paw,118,geopy
+West MI & Grand Rapids,Allegan,86,geopy
+West MI & Grand Rapids,Martin,66,geopy
+West MI & Grand Rapids,Spring Lake,60,geopy
+West MI & Grand Rapids,Hastings,43,geopy
+West MI & Grand Rapids,Comstock Park,37,geopy
+West MI & Grand Rapids,Grand Haven,36,geopy
+West MI & Grand Rapids,Big Rapids,29,geopy
+West MI & Grand Rapids,Caledonia,29,geopy
+West MI & Grand Rapids,Wayland,24,geopy
+West MI & Grand Rapids,Marshall,19,geopy
+West MI & Grand Rapids,Rockford,18,geopy
+West MI & Grand Rapids,South Haven,17,geopy
+West MI & Grand Rapids,Ionia,16,geopy
+West MI & Grand Rapids,Charlotte,14,geopy
+West MI & Grand Rapids,Grandville,11,geopy
+West MI & Grand Rapids,Remus,11,geopy
+West MI & Grand Rapids,Saugatuck,11,geopy
+West MI & Grand Rapids,Fremont,9,geopy
+West MI & Grand Rapids,Parchment,8,geopy
+West MI & Grand Rapids,Allendale,6,geopy
+West MI & Grand Rapids,Delton,6,geopy
+West MI & Grand Rapids,Marne,6,geopy
+West MI & Grand Rapids,Trufant,6,geopy
+West MI & Grand Rapids,Belding,5,geopy
+West MI & Grand Rapids,Dorr,5,geopy
+West MI & Grand Rapids,Eaton Rapids,5,geopy
+West MI & Grand Rapids,New Era,5,geopy
+West MI & Grand Rapids,Richland Township,5,geopy
+West MI & Grand Rapids,Ada,4,geopy
+West MI & Grand Rapids,Belmont,4,geopy
+West MI & Grand Rapids,Fruitport,4,geopy
+West MI & Grand Rapids,Grand Junction,4,geopy
+West MI & Grand Rapids,Lowell,4,geopy
+West MI & Grand Rapids,Plainwell,4,geopy
+West MI & Grand Rapids,West Olive,4,geopy
+West MI & Grand Rapids,Westphalia,4,geopy
+West MI & Grand Rapids,City of Norton Shores,3,setlist.fm
+West MI & Grand Rapids,Coldwater Township,3,setlist.fm
+West MI & Grand Rapids,Fennville,3,geopy
+West MI & Grand Rapids,Hart,3,geopy
+West MI & Grand Rapids,Hudsonville,3,geopy
+West MI & Grand Rapids,Marshall Township,3,setlist.fm
+West MI & Grand Rapids,Mattawan,3,geopy
+West MI & Grand Rapids,Springfield,3,geopy
+West MI & Grand Rapids,Village of Fowler,3,setlist.fm
+West MI & Grand Rapids,Wyoming,3,geopy
+West MI & Grand Rapids,Zeeland,3,geopy
+West MI & Grand Rapids,Bangor,2,geopy
+West MI & Grand Rapids,Coopersville,2,geopy
+West MI & Grand Rapids,Gowen,2,geopy
+West MI & Grand Rapids,Holton,2,geopy
+West MI & Grand Rapids,Kentwood,2,geopy
+West MI & Grand Rapids,Lyons,2,geopy
+West MI & Grand Rapids,Montague,2,geopy
+West MI & Grand Rapids,Muskegon Heights,2,geopy
+West MI & Grand Rapids,Portage,2,geopy
+West MI & Grand Rapids,Saint Johns,2,geopy
+West MI & Grand Rapids,Sparta,2,geopy
+West MI & Grand Rapids,Stanton,2,geopy
+West MI & Grand Rapids,Whitehall,2,geopy
+West MI & Grand Rapids,Amble,1,geopy
+West MI & Grand Rapids,Augusta,1,geopy
+West MI & Grand Rapids,Bridgeton,1,geopy
+West MI & Grand Rapids,Byron Center,1,geopy
+West MI & Grand Rapids,Cedar Springs,1,geopy
+West MI & Grand Rapids,Dowling,1,geopy
+West MI & Grand Rapids,Galesburg,1,geopy
+West MI & Grand Rapids,Gobles,1,geopy
+West MI & Grand Rapids,Hartford,1,geopy
+West MI & Grand Rapids,Hersey,1,geopy
+West MI & Grand Rapids,Lake Odessa,1,geopy
+West MI & Grand Rapids,Mears,1,geopy
+West MI & Grand Rapids,Nashville,1,geopy
+West MI & Grand Rapids,Richland,1,geopy
+West MI & Grand Rapids,Saint Louis,1,geopy
+West MI & Grand Rapids,Shelbyville,1,geopy
+West MI & Grand Rapids,Shepherd,1,geopy
+West MI & Grand Rapids,Vicksburg,1,geopy
+West MI & Grand Rapids,Watervliet,1,geopy
+West MI & Grand Rapids,White Cloud,1,geopy
+Northern MI,Traverse City,523,geopy
+Northern MI,Marquette,248,geopy
+Northern MI,Interlochen,202,geopy
+Northern MI,Mackinac Island,145,geopy
+Northern MI,Harris,138,geopy
+Northern MI,Manistee,128,geopy
+Northern MI,Cadillac,100,geopy
+Northern MI,Wellston,100,geopy
+Northern MI,Sault Ste. Marie,99,geopy
+Northern MI,Houghton,68,geopy
+Northern MI,Petoskey,66,geopy
+Northern MI,Republic,60,geopy
+Northern MI,Escanaba,46,geopy
+Northern MI,Harbor Springs,44,geopy
+Northern MI,Hancock,34,geopy
+Northern MI,Gaylord,27,geopy
+Northern MI,Saint Ignace,27,geopy
+Northern MI,Harrison,26,geopy
+Northern MI,Charlevoix,21,geopy
+Northern MI,Calumet,20,geopy
+Northern MI,Kalkaska,17,geopy
+Northern MI,Oscoda,15,geopy
+Northern MI,Alpena,12,geopy
+Northern MI,Peshawbestown,11,geopy
+Northern MI,Bay Harbor,10,geopy
+Northern MI,Wolverine,10,geopy
+Northern MI,Lake Leelanau,9,geopy
+Northern MI,Boyne City,8,geopy
+Northern MI,Ironwood,8,geopy
+Northern MI,Sawyer,8,geopy
+Northern MI,Buckley,7,geopy
+Northern MI,Nahma,7,geopy
+Northern MI,Watersmeet,7,geopy
+Northern MI,East Tawas,6,geopy
+Northern MI,Gladstone,6,geopy
+Northern MI,Negaunee,6,geopy
+Northern MI,Norway,6,geopy
+Northern MI,Beaver Island,5,geopy
+Northern MI,Bellaire,5,geopy
+Northern MI,Manistique,5,geopy
+Northern MI,Mio,5,geopy
+Northern MI,Williamsburg,5,geopy
+Northern MI,Brimley,4,geopy
+Northern MI,Elk Rapids,4,geopy
+Northern MI,Northport,4,geopy
+Northern MI,Cheboygan,3,geopy
+Northern MI,Crystal Falls,3,geopy
+Northern MI,Eastport,3,geopy
+Northern MI,Ishpeming,3,geopy
+Northern MI,Mancelona,3,geopy
+Northern MI,Munising,3,geopy
+Northern MI,Ontonagon,3,geopy
+Northern MI,Prudenville,3,geopy
+Northern MI,Acme,2,geopy
+Northern MI,City of Tawas City,2,setlist.fm
+Northern MI,Copemish,2,geopy
+Northern MI,Cross Village,2,geopy
+Northern MI,Crystal,2,geopy
+Northern MI,Ellsworth,2,geopy
+Northern MI,Empire,2,geopy
+Northern MI,Grayling,2,geopy
+Northern MI,Honor,2,geopy
+Northern MI,Kingsford,2,geopy
+Northern MI,L Anse,2,geopy
+Northern MI,Lake Ann,2,geopy
+Northern MI,Lake City,2,geopy
+Northern MI,Long Lake,2,geopy
+Northern MI,Otsego,2,geopy
+Northern MI,Rapid City,2,geopy
+Northern MI,Wakefield,2,geopy
+Northern MI,West Branch,2,geopy
+Northern MI,Alger,1,geopy
+Northern MI,Benzonia,1,geopy
+Northern MI,Beulah,1,geopy
+Northern MI,Boyne Falls,1,geopy
+Northern MI,Chassell,1,geopy
+Northern MI,Glen Arbor,1,geopy
+Northern MI,Gould City,1,geopy
+Northern MI,Harrisville,1,geopy
+Northern MI,Houghton Lake,1,geopy
+Northern MI,Iron Mountain,1,geopy
+Northern MI,Little Lake,1,geopy
+Northern MI,Mackinaw City,1,geopy
+Northern MI,Mohawk,1,geopy
+Northern MI,Omer,1,geopy
+Northern MI,Roscommon,1,geopy
+Northern MI,Rose City,1,geopy
+Northern MI,Suttons Bay,1,geopy
+Other MI,Flint,1562,geopy
+Other MI,Saginaw,524,geopy
+Other MI,Bay City,345,geopy
+Other MI,New Buffalo,279,geopy
+Other MI,Brooklyn,229,geopy
+Other MI,Howell,212,geopy
+Other MI,Jackson,194,geopy
+Other MI,Three Oaks,133,geopy
+Other MI,Lexington,101,geopy
+Other MI,Chelsea,84,geopy
+Other MI,Midland,79,geopy
+Other MI,Birch Run,78,geopy
+Other MI,Port Huron,63,geopy
+Other MI,Swartz Creek,58,geopy
+Other MI,Ludington,51,geopy
+Other MI,Frankenmuth,46,geopy
+Other MI,Benton Harbor,45,geopy
+Other MI,Leonidas,34,geopy
+Other MI,St. Joseph,32,geopy
+Other MI,Mount Morris,29,geopy
+Other MI,Clio,27,geopy
+Other MI,Coleman,26,geopy
+Other MI,Lapeer,26,geopy
+Other MI,Sturgis,25,geopy
+Other MI,Fowlerville,19,geopy
+Other MI,Hell,19,geopy
+Other MI,Hillsdale,19,geopy
+Other MI,Saint Clair,18,geopy
+Other MI,Farwell,17,geopy
+Other MI,Grass Lake,17,geopy
+Other MI,City of Grand Blanc,14,setlist.fm
+Other MI,Niles,13,geopy
+Other MI,Michigan Center,12,geopy
+Other MI,Berrien Springs,11,geopy
+Other MI,Brighton,11,geopy
+Other MI,Evart,11,geopy
+Other MI,Buchanan,9,geopy
+Other MI,Chesaning,9,geopy
+Other MI,Freeland,9,geopy
+Other MI,Holly,9,geopy
+Other MI,Napoleon Township,9,setlist.fm
+Other MI,Baldwin,8,geopy
+Other MI,Custer,7,geopy
+Other MI,Port Sanilac,7,geopy
+Other MI,Vassar,7,geopy
+Other MI,Adrian,6,geopy
+Other MI,Fenton,6,geopy
+Other MI,Ida,6,geopy
+Other MI,Marysville,6,geopy
+Other MI,Saganing,6,geopy
+Other MI,Spring Arbor,6,geopy
+Other MI,Albion,5,geopy
+Other MI,Bridgman,5,geopy
+Other MI,Centreville,5,geopy
+Other MI,Goodells,5,geopy
+Other MI,Onsted,5,geopy
+Other MI,Ottawa Lake,5,geopy
+Other MI,Temperance,5,geopy
+Other MI,Three Rivers,5,geopy
+Other MI,Baroda,4,geopy
+Other MI,Burton,4,geopy
+Other MI,Gladwin,4,geopy
+Other MI,Mendon,4,geopy
+Other MI,Owosso,4,geopy
+Other MI,Dowagiac,3,geopy
+Other MI,Galien,3,geopy
+Other MI,Mason,3,geopy
+Other MI,Metamora,3,geopy
+Other MI,Morenci,3,geopy
+Other MI,Beaverton,2,geopy
+Other MI,Edwardsburg,2,geopy
+Other MI,Flushing,2,geopy
+Other MI,Harbor Beach,2,geopy
+Other MI,Linden,2,geopy
+Other MI,Petersburg,2,geopy
+Other MI,Bad Axe,1,geopy
+Other MI,Britton,1,geopy
+Other MI,Capac,1,geopy
+Other MI,Croswell,1,geopy
+Other MI,Essexville,1,geopy
+Other MI,Hamburg,1,geopy
+Other MI,Imlay City,1,geopy
+Other MI,Kingston,1,geopy
+Other MI,Mackinaw Township,1,geopy
+Other MI,Manchester,1,geopy
+Other MI,Memphis,1,geopy
+Other MI,Parma,1,geopy
+Other MI,Pentwater,1,geopy
+Other MI,Pleasant Lake,1,geopy
+Other MI,Ruth,1,geopy
+Other MI,Sandusky,1,geopy
+Other MI,Scottville,1,geopy
+Other MI,Stockbridge,1,geopy
+Other MI,Tecumseh,1,geopy
+Other MI,University Center,1,setlist.fm
+Other MI,Wheeler Township,1,geopy
+Other MI,Yale,1,geopy

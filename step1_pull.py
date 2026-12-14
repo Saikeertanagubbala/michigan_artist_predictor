@@ -1,4 +1,4 @@
-"""Step 1: pull Michigan setlists (setlist.fm) and artist info (Last.fm) into cache/.
+"""Step 1: pull Michigan setlists (setlist.fm) and artist tags (MusicBrainz) into cache/.
 
 Older years come from the cache. The most recent years are re-downloaded every run,
 so newly logged shows get picked up. If the daily limit is hit, rerun later:
@@ -13,8 +13,8 @@ import requests
 import config
 
 SETLIST_URL = "https://api.setlist.fm/rest/1.0/search/setlists"
-LASTFM_URL = "https://ws.audioscrobbler.com/2.0/"
-LASTFM_CACHE = os.path.join(config.CACHE_DIR, "lastfm", "artists.json")
+MB_URL = "https://musicbrainz.org/ws/2/artist/"
+MB_CACHE = os.path.join(config.CACHE_DIR, "musicbrainz", "artists.json")
 
 
 def setlistfm_get(params, cache_name, force=False):
@@ -82,41 +82,88 @@ def load_all_setlists():
     return setlists
 
 
-def lastfm_lookup(mbid, name, cache):
-    key = mbid if mbid else "name:" + name.lower()
-    if key in cache:
-        return cache[key]
+def mb_tags(artist):
+    """Tag names for one MusicBrainz artist, most-voted first."""
+    tags = sorted(artist.get("tags", []), key=lambda t: -t.get("count", 0))
+    return [t["name"].lower() for t in tags]
 
-    result = {"listeners": None, "playcount": None, "tags": []}
-    tries = []
-    if mbid:
-        tries.append({"mbid": mbid})
-    tries.append({"artist": name, "autocorrect": 1})
-    for extra in tries:
-        params = {"method": "artist.getinfo", "api_key": config.LASTFM_KEY, "format": "json"}
-        params.update(extra)
+
+def mb_get(url, params):
+    """GET from MusicBrainz at their 1 request/second limit. Returns (status, json or None)."""
+    headers = {"User-Agent": config.APP_USER_AGENT, "Accept": "application/json"}
+    for attempt in range(4):
         try:
-            r = requests.get(LASTFM_URL, params=params, timeout=30)
-            time.sleep(0.25)
-            data = r.json()
-        except Exception as e:
-            print("  Last.fm error for", name, e)
+            r = requests.get(url, headers=headers, params=params, timeout=30)
+        except requests.RequestException as e:
+            print("  MusicBrainz error", e)
+            time.sleep(5 * (attempt + 1))
             continue
-        if "artist" not in data:
+        time.sleep(1.1)
+        if r.status_code in (429, 503):
+            time.sleep(5 * (attempt + 1))
             continue
-        a = data["artist"]
-        stats = a.get("stats", {})
-        tag_list = a.get("tags", {}).get("tag", [])
-        if isinstance(tag_list, dict):
-            tag_list = [tag_list]
-        result = {
-            "listeners": int(stats.get("listeners", 0)),
-            "playcount": int(stats.get("playcount", 0)),
-            "tags": [t["name"].lower() for t in tag_list],
-        }
-        break
-    cache[key] = result
-    return result
+        return r.status_code, (r.json() if r.status_code == 200 else None)
+    return None, None
+
+
+def save_mb_cache(cache):
+    with open(MB_CACHE, "w") as f:
+        json.dump(cache, f)
+
+
+def musicbrainz_lookup(mbids, cache):
+    """Add {"tags": [...]} for each new MBID to cache. Looks artists up in batches of 50 with
+    the search API, then one at a time for any the search missed. Errors are not cached,
+    so failed artists are retried next run."""
+    mbids = [m for m in mbids if m not in cache]
+    for i in range(0, len(mbids), 50):
+        batch = mbids[i:i + 50]
+        status, data = mb_get(MB_URL, {"query": " OR ".join("arid:" + m for m in batch),
+                                       "limit": 100, "fmt": "json"})
+        if status != 200:
+            print("  MusicBrainz search failed:", status)
+            continue
+        for a in data.get("artists", []):
+            if a["id"] in batch:
+                cache[a["id"]] = {"tags": mb_tags(a)}
+        if (i // 50) % 20 == 19:
+            print(f"  {min(i + 50, len(mbids))} of {len(mbids)} searched")
+            save_mb_cache(cache)
+    missing = [m for m in mbids if m not in cache]
+    if missing:
+        print(f"  {len(missing)} not found by search, looking up one at a time")
+    for j, m in enumerate(missing, 1):
+        if j % 50 == 0:
+            print(f"  {j} of {len(missing)} looked up one at a time")
+            save_mb_cache(cache)
+        status, data = mb_get(MB_URL + m, {"inc": "tags", "fmt": "json"})
+        if status == 200:
+            cache[m] = {"tags": mb_tags(data)}
+        elif status is None:
+            print(f"  MusicBrainz kept failing for {m}; it will be retried next run")
+        elif status == 404:
+            cache[m] = {"tags": []}
+    save_mb_cache(cache)
+
+
+def count_missing_mbid():
+    """Count artists (and their setlists) with no MusicBrainz ID. Reads the cache only."""
+    setlists = load_all_setlists()
+    all_artists, missing_artists = set(), set()
+    missing_setlists = 0
+    for s in setlists:
+        artist = s["artist"]
+        mbid = artist.get("mbid")
+        all_artists.add(mbid or "name:" + artist["name"].lower())
+        if not mbid:
+            missing_artists.add(artist["name"].lower())
+            missing_setlists += 1
+    n_art, n_set = len(all_artists), len(setlists)
+    print(f"Artists without MBID:  {len(missing_artists)} of {n_art} "
+          f"({100 * len(missing_artists) / max(n_art, 1):.1f}%)")
+    print(f"Setlists affected:     {missing_setlists} of {n_set} "
+          f"({100 * missing_setlists / max(n_set, 1):.1f}%)")
+    return missing_artists
 
 
 def run(refresh=True):
@@ -130,31 +177,21 @@ def run(refresh=True):
             print(f"Stopped during {year}. Rerun the pipeline later to continue.")
             return False
 
-    print("Step 1: Last.fm lookups for new artists")
+    print("Step 1: MusicBrainz tags for new artists")
     cache = {}
-    if os.path.exists(LASTFM_CACHE):
-        with open(LASTFM_CACHE) as f:
+    if os.path.exists(MB_CACHE):
+        with open(MB_CACHE) as f:
             cache = json.load(f)
-    seen = set()
-    count = 0
-    for s in load_all_setlists():
-        artist = s["artist"]
-        key = artist.get("mbid") or "name:" + artist["name"].lower()
-        if key in seen:
-            continue
-        seen.add(key)
-        if key not in cache:
-            lastfm_lookup(artist.get("mbid") or "", artist["name"], cache)
-            count += 1
-            if count % 200 == 0:
-                print(" ", count, "new artists looked up")
-                with open(LASTFM_CACHE, "w") as f:
-                    json.dump(cache, f)
-    with open(LASTFM_CACHE, "w") as f:
-        json.dump(cache, f)
-    print(f"  {count} new artists looked up, {len(cache)} total cached")
+    mbids = sorted({s["artist"]["mbid"] for s in load_all_setlists() if s["artist"].get("mbid")})
+    before = len(cache)
+    musicbrainz_lookup(mbids, cache)
+    print(f"  {len(cache) - before} new artists looked up, {len(cache)} total cached")
     return True
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+    if "--count-missing-mbid" in sys.argv:
+        count_missing_mbid()
+    else:
+        run()
