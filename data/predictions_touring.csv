@@ -689,7 +689,7 @@ a0befa17-6652-43c7-a211-3c84432f15cd,Nekrogoblikon,12,2026-11-03,2026-11-03,Detr
 4cd556a5-db82-43f6-8d55-99598b42da8f,Kenny G,7,2026-11-13,2026-11-13,Mount Pleasant,Soaring Eagle Casino,West MI & Grand Rapids,6,4,0.537,0.786
 79c976f6-0a85-42d6-9e01-8ae2c5592bc2,Arkells,12,2026-04-28,2026-04-28,Detroit,Saint Andrew's Hall,Metro Detroit,11,2,0.701,0.308
 2c311e1d-5da3-4ffb-a46e-572981b5849f,Chingy,7,2026-08-28,2026-08-28,Mount Morris,Genesee County Fairgrounds,Other MI,6,3,0.638,0.812
-1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,Todd Rundgren,15,2026-08-17,2026-08-20,"Kalamazoo, Royal Oak, Saginaw","Bell's Eccentric Cafe, Royal Oak Music Theatre, Temple Theatre",West MI & Grand Rapids,14,4,0.724,0.64
+1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,Todd Rundgren,15,2026-08-17,2026-08-20,"Kalamazoo, Royal Oak, Saginaw","Bell's Eccentric Cafe, Royal Oak Music Theatre, Temple Theatre",West MI & Grand Rapids,14,4,0.736,0.674
 a66145e9-2391-4e0f-93f8-357ddac7f3b6,The Widdler,9,2026-08-06,2026-08-06,Republic,Forest Stage,Northern MI,8,2,0.628,0.878
 1b54e90c-638e-4fdd-a20e-4ab09db9fdaf,The Get Up Kids,10,2026-06-12,2026-06-12,Sterling Heights,Michigan Lottery Amphitheatre at Freedom Hill,Metro Detroit,9,3,0.726,0.325
 d736e4c1-94ef-4bf6-b9f1-63b09eda2702,Bethel Music,7,2026-10-24,2026-10-24,Royal Oak,Royal Oak Music Theatre,Metro Detroit,6,3,0.291,0.596
@@ -1067,7 +1067,7 @@ e625b520-f85a-4c16-aa30-febcd08c7359,In Her Own Words,6,2026-03-08,2026-03-08,De
 939c23cf-4d69-4b25-9c1e-f210ae61bab7,Astronoid,6,2026-03-20,2026-03-20,Detroit,El Club,Metro Detroit,5,2,0.421,0.256
 a4ba3c8d-468c-4b99-b732-91b3e737d19d,Holly Bowling,2,2026-10-02,2026-10-02,Ann Arbor,The Ark,Ann Arbor,1,1,0.091,0.645
 f32d94e8-8d55-4ee2-9077-53d1c024a03b,The Lemon Twigs,7,2026-04-27,2026-04-27,Ann Arbor,Blind Pig,Ann Arbor,6,2,0.515,0.871
-4ba1bd10-44fb-4335-a295-37f26c8a5f37,Novelists,5,2026-09-16,2026-09-16,Grand Rapids,GLC Live at 20 Monroe,West MI & Grand Rapids,4,2,0.72,0.81
+4ba1bd10-44fb-4335-a295-37f26c8a5f37,NOVELISTS,5,2026-09-16,2026-09-16,Grand Rapids,GLC Live at 20 Monroe,West MI & Grand Rapids,4,2,0.72,0.81
 f1e0c3fb-1ecb-49fa-bebd-5b0aedb33737,Sullivan King,10,2026-06-27,2026-06-27,Rothbury,Double JJ Ranch,West MI & Grand Rapids,9,2,0.622,0.524
 749ef494-8518-4b49-b685-63d8e728d25c,Madison Beer,6,2026-07-09,2026-07-09,Detroit,Fox Theatre,Metro Detroit,5,1,0.386,0.431
 f395af92-1289-4ae8-95c4-871e4fc3ccfd,David Lee Murphy,4,2026-09-24,2026-09-25,"Clarkston, Grand Rapids","Acrisure Amphitheater, Pine Knob Music Theatre",Metro Detroit,3,3,0.328,0.6
@@ -1744,6 +1744,7 @@ bfbcb58b-2403-4550-944e-e405e733524a,Post Sex Nachos,3,2026-10-06,2026-10-06,Lan
 5cfd01c7-f308-4aa6-a489-36a43aeee525,Kai Wachi,4,2026-06-27,2026-06-27,Rothbury,Double JJ Ranch,West MI & Grand Rapids,3,2,0.425,0.508
 956f2c57-97f3-4a0b-b5ca-576d367dc822,Chris Knight,4,2026-07-10,2026-07-10,Three Oaks,Acorn Theater,Other MI,3,2,0.653,0.832
 da1fd423-e121-4d4e-a040-c9520e1bcb62,Devault,2,2026-06-25,2026-06-25,Rothbury,Double JJ Ranch,West MI & Grand Rapids,1,1,0.277,0.458
+bfad21ad-c2fa-47f2-8d12-d9f9da8bbff1,Truth,3,2026-12-11,2026-12-11,Grand Rapids,Elevation,West MI & Grand Rapids,2,1,0.391,0.461
 6d9e2ce3-5557-469c-a99d-ec2d0b9be7f0,Zingara,5,2026-03-07,2026-03-07,Grand Rapids,The Intersection,West MI & Grand Rapids,4,2,0.615,0.672
 bc153bd5-7963-4195-a6fb-c38588f31007,Ruel,2,2026-02-28,2026-02-28,Detroit,Masonic Jack White Theatre,Metro Detroit,1,1,0.311,0.421
 82765bc6-c8b5-4530-8fd7-cc29a7b3346d,Palace,2,2026-11-10,2026-11-10,Detroit,Saint Andrew's Hall,Metro Detroit,1,1,0.321,0.387
@@ -2323,12 +2324,16 @@ a41f4999-bb82-4d27-aa5f-75b968bcf8c8,Mantra Of Morta,2,2026-08-15,2026-08-15,Bat
 e32f7fd4-9b61-4058-acb9-569e1eb38419,James And The Cold Gun,2,2026-03-27,2026-03-28,"Grand Rapids, Sault Ste. Marie","DreamMakers Theater, Kewadin Casino, The Intersection",West MI & Grand Rapids,1,1,0.356,0.642
 604dd351-5f3a-479f-b33a-615db3b2dcfb,MASTER BOOT RECORD,2,2026-04-28,2026-04-28,Hamtramck,The Sanctuary,Metro Detroit,1,1,0.482,0.278
 a4a38cb5-5512-45e0-b78f-02ad9fff0f64,Heavy//Hitter,4,2026-12-02,2026-12-02,Detroit,TSDMAAC,Metro Detroit,3,1,0.542,0.178
+3f7fd212-87df-44df-a1ca-13b6d0d4a91e,Jarrod Walker,1,2026-12-16,2026-12-16,Detroit,El Club,Metro Detroit,0,0,0.269,0.217
 d8e3cb61-107c-4098-ac1d-2e491494a364,Joey Cash,1,2026-12-13,2026-12-13,Detroit,Long Play,Metro Detroit,0,0,0.269,0.217
 e6aa03cb-8dde-49bf-84e5-24816f1e8821,Legacy Five,2,2026-12-13,2026-12-13,Belleville,Bethany Bible Church,Metro Detroit,1,1,0.537,0.302
 a03666b0-23ba-455f-bc74-1e8a7140fed3,La Sécurité,1,2026-12-13,2026-12-13,Detroit,Lager House,Metro Detroit,0,0,0.425,0.292
 147a22c0-3950-4922-a22e-a530b2351662,The Slow Death,2,2026-12-13,2026-12-13,Melvindale,Parts & Labor,Metro Detroit,1,1,0.717,0.243
 e1340740-41fb-4d11-a0d6-14ef183b836e,Triple Black,2,2026-12-12,2026-12-12,Westland,The Token Lounge,Metro Detroit,1,1,0.619,0.178
 b17542c8-ddf9-478a-bf83-92099887aa9f,Jake Slater,2,2026-12-12,2026-12-12,Lexington,Lexington Village Theatre,Other MI,1,1,0.636,0.699
+84f33162-eeef-469d-a6f7-65aa8282cbb0,JoeBig,2,2026-12-11,2026-12-11,Grand Rapids,Elevation,West MI & Grand Rapids,1,1,0.609,0.613
+ded99500-6787-4770-9991-db029d71c33e,Medicine Place,2,2026-12-11,2026-12-11,Grand Rapids,Elevation,West MI & Grand Rapids,1,1,0.609,0.613
+aead07ab-d93f-400c-b51f-bde24e02f953,Dr. Ushūu,1,2026-12-11,2026-12-11,Grand Rapids,Elevation,West MI & Grand Rapids,0,0,0.31,0.513
 f0cc8eb7-d333-4a06-b5cb-3a23538f9743,Josh Johnson,1,2026-12-11,2026-12-11,Detroit,The Fillmore Detroit,Metro Detroit,0,0,0.269,0.217
 a9477b96-2c7d-4330-91d9-4bced40e4b9a,JYT,1,2026-12-08,2026-12-08,Detroit,Little Caesars Arena,Metro Detroit,0,0,0.301,0.214
 acd1a23c-eba0-4d76-8b92-109d404d5531,Bella Kay,2,2026-12-08,2026-12-08,Detroit,Little Caesars Arena,Metro Detroit,1,1,0.687,0.246
@@ -2697,6 +2702,7 @@ ceba63c6-390b-4741-830f-6877a9869943,$lim Gucci,1,2026-09-15,2026-09-15,Clarksto
 2cd302f3-d66a-421e-b6b8-2a8c2ca511c4,Emma Ogier,1,2026-09-14,2026-09-14,Grand Rapids,The Pyramid Scheme,West MI & Grand Rapids,0,0,0.309,0.594
 2a1db8bf-3b5c-4784-8295-f9ed7bddc3b6,Groovebox,1,2026-09-14,2026-09-14,Lansing,Green Door Blues Bar & Grill,Lansing,0,0,0.25,0.857
 dd08d011-75a8-4689-81dc-24b7ec662a26,Glo Gang,1,2026-09-14,2026-09-14,Detroit,The Fillmore Detroit,Metro Detroit,0,0,0.227,0.244
+fb4eb4e2-3495-4570-a197-a3af84089187,Mauled,1,2026-09-13,2026-09-13,Detroit,Saint Andrew's Hall,Metro Detroit,0,0,0.368,0.234
 3b5d02e0-269d-4862-bfc5-effa5f6c1dc5,Phantom,1,2026-09-13,2026-09-13,Detroit,Crypt,Metro Detroit,0,0,0.368,0.234
 654ba7d6-509e-4154-94b9-5be679a9fee5,Eastside Still Alive,1,2026-09-12,2026-09-12,Ferndale,Magic Bag,Metro Detroit,0,0,0.315,0.253
 6e878f15-50aa-4087-966a-f3cc1f06dce3,Egobreak,1,2026-09-12,2026-09-12,Detroit,Majestic Theatre,Metro Detroit,0,0,0.227,0.244
@@ -2894,9 +2900,7 @@ b11cb9af-684a-4973-aed1-b2079395da90,Cofresi,1,2026-08-07,2026-08-08,Republic,"B
 b8a2a304-b98c-4c69-985b-e58a681069fd,Nunya,1,2026-08-08,2026-08-08,Lansing,The Green Door,Lansing,0,0,0.273,0.879
 cb660058-2aeb-428b-ae74-7bf88e6d50d9,Wolf'd,1,2026-08-08,2026-08-08,Republic,Forest Stage,Northern MI,0,0,0.27,0.813
 e76950b0-6848-4002-9575-3ef3d4b83e88,Stikman,1,2026-08-07,2026-08-07,Republic,Dab Tent Stage,Northern MI,0,0,0.276,0.789
-84f33162-eeef-469d-a6f7-65aa8282cbb0,JoeBig,1,2026-08-07,2026-08-07,Republic,Forest Stage,Northern MI,0,0,0.276,0.789
 5d580207-10b8-4a4a-a64f-40cbd1f7a244,The 400 Degreez Band,1,2026-08-07,2026-08-07,Republic,Big Smoke Stage,Northern MI,0,0,0.276,0.789
-ded99500-6787-4770-9991-db029d71c33e,Medicine Place,1,2026-08-07,2026-08-07,Republic,Forest Stage,Northern MI,0,0,0.276,0.789
 f57ceb78-1e1d-427e-8fad-30d63acf9d4a,Mims,1,2026-08-07,2026-08-07,Republic,Big Smoke Stage,Northern MI,0,0,0.345,0.847
 e99c4636-91e1-45d5-a178-b9d1d869f90f,Mayple,1,2026-08-07,2026-08-07,Republic,Forest Stage,Northern MI,0,0,0.276,0.789
 af2a1189-0b69-4cd7-965b-fb33fe035a26,My House Walkthrough,1,2026-08-07,2026-08-07,Berkley,Reware Vintage,Metro Detroit,0,0,0.28,0.231

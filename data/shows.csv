@@ -47085,7 +47085,7 @@ b4079ee,d06bd3aa-4c7d-4132-8d02-8d72364da0b4,d06bd3aa-4c7d-4132-8d02-8d72364da0b
 534e9b91,4cfe744b-fcfc-4d05-8627-d0f4f3969163,4cfe744b-fcfc-4d05-8627-d0f4f3969163,Denison Witmer,2025-10-11,33d3dcd9,Covenant Fine Arts Center,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,14
 53449ba9,593f8594-83ad-4df4-a9b8-e4d225f55440,593f8594-83ad-4df4-a9b8-e4d225f55440,Saves the Day,2025-10-11,7bd3da38,Russell Industrial Center,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,15
 4b489f4e,211be864-3ac9-4c0b-8475-4a5166c2bf9b,211be864-3ac9-4c0b-8475-4a5166c2bf9b,Custodians,2025-10-11,4bd66f46,New Dodge Lounge,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,1
-4b425f02,4ba1bd10-44fb-4335-a295-37f26c8a5f37,4ba1bd10-44fb-4335-a295-37f26c8a5f37,Novelists,2025-10-11,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,9
+4b425f02,4ba1bd10-44fb-4335-a295-37f26c8a5f37,4ba1bd10-44fb-4335-a295-37f26c8a5f37,NOVELISTS,2025-10-11,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,9
 34f4d73,ee983b0a-0b88-4d6a-b799-94134815982d,ee983b0a-0b88-4d6a-b799-94134815982d,Shadow of Jupiter,2025-10-11,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 34e8dbf,d3f47497-c36a-4ecb-9e9f-3ee34a086aa8,d3f47497-c36a-4ecb-9e9f-3ee34a086aa8,Franni Cash,2025-10-11,2bd6d012,Van Andel Arena,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 334744c9,5c2593bc-1621-4c4d-821b-b7bb6ff213b5,5c2593bc-1621-4c4d-821b-b7bb6ff213b5,Saint Motel,2025-10-11,13d63971,The Intersection,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,18
@@ -51328,7 +51328,7 @@ b5e4d06,596ffa74-3d08-44ef-b113-765d43d12738,596ffa74-3d08-44ef-b113-765d43d1273
 135ba53d,8223a7bd-1b5d-4470-8f6a-1a026d1950a8,8223a7bd-1b5d-4470-8f6a-1a026d1950a8,Big Life,2025-02-15,2bd640d6,Lager House,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 135a49a5,27f80c53-b254-48a1-b772-e5d9ccd75426,27f80c53-b254-48a1-b772-e5d9ccd75426,Eli Winders,2025-02-15,43d5c323,El Club,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 b5e9526,aeab76db-be02-47a0-9fa9-f42e33c10954,aeab76db-be02-47a0-9fa9-f42e33c10954,Tyler Braden,2025-02-14,13d63971,The Intersection,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
-b51715e,b0e4bc50-3062-4d31-afad-def6a6b7a8e9,b0e4bc50-3062-4d31-afad-def6a6b7a8e9,Alan Walker,2025-02-14,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,35
+b51715e,406cd256-c8b3-4465-baaa-08c1253e8bfa,406cd256-c8b3-4465-baaa-08c1253e8bfa,Alan Walker,2025-02-14,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,35
 7b5c1610,7e1f2cd0-8df1-41b4-ad06-0314c97a98d0,7e1f2cd0-8df1-41b4-ad06-0314c97a98d0,Machinery of the Human Heart,2025-02-14,33d224a9,The Sanctuary,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,4
 735c1639,fcefa5c2-a874-4722-b384-fb0ba560f66b,fcefa5c2-a874-4722-b384-fb0ba560f66b,Sarah and the Safe Word,2025-02-14,33d224a9,The Sanctuary,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,0
 735c1611,a11d51d5-d70e-4972-a5f1-a4747b29c047,a11d51d5-d70e-4972-a5f1-a4747b29c047,Everybody's Worried About Owen,2025-02-14,33d224a9,The Sanctuary,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,0
@@ -51646,8 +51646,11 @@ b5c6546,43e5ae21-3048-4d4b-a274-5d3cb7ab33bd,43e5ae21-3048-4d4b-a274-5d3cb7ab33b
 4b535f4e,733c6e6f-0306-403e-9243-82b16a4f82d8,733c6e6f-0306-403e-9243-82b16a4f82d8,Excision,2025-01-01,2bd774ba,Masonic Temple Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 4353fb97,ba2a6b88-f467-48d0-a503-5f098aefd54e,ba2a6b88-f467-48d0-a503-5f098aefd54e,Carmine Appice,2025-01-01,4bd3db0a,The Token Lounge,Westland,42.3238056,-83.4005321,geopy,Metro Detroit,0
 4353fb93,09eeeefd-96ad-489b-a5d9-4fbfc40de5ef,09eeeefd-96ad-489b-a5d9-4fbfc40de5ef,Cactus,2025-01-01,4bd3db0a,The Token Lounge,Westland,42.3238056,-83.4005321,geopy,Metro Detroit,0
+7b7bf240,3f7fd212-87df-44df-a1ca-13b6d0d4a91e,3f7fd212-87df-44df-a1ca-13b6d0d4a91e,Jarrod Walker,2026-12-16,43d5c323,El Club,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 5b7c4760,89ec8338-c6a8-4fa4-ac32-f4a5701aa522,89ec8338-c6a8-4fa4-ac32-f4a5701aa522,Never the Crash,2026-12-16,53dffb61,Rock & Brews,Royal Oak,42.4894801,-83.1446485,geopy,Metro Detroit,0
 3371e481,6e019bc6-5c23-4935-94f0-4a896631d846,6e019bc6-5c23-4935-94f0-4a896631d846,Jonas Brothers,2026-12-15,2bd6d012,Van Andel Arena,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
+7b7bee50,244f5a3d-d756-471b-8278-537d684f549a,244f5a3d-d756-471b-8278-537d684f549a,Heartsick,2026-12-13,7bdf0640,The Loading Dock,Buchanan,41.8273815,-86.3598709,geopy,Other MI,8
+637bee5b,f10177e4-b7f7-4e63-92b6-c805c6cc54d6,f10177e4-b7f7-4e63-92b6-c805c6cc54d6,Nonpoint,2026-12-13,7bdf0640,The Loading Dock,Buchanan,41.8273815,-86.3598709,geopy,Other MI,0
 537bfb95,1801bd47-46ae-49ff-bfcd-6e01b562d880,1801bd47-46ae-49ff-bfcd-6e01b562d880,Black Stone Cherry,2026-12-13,33d5ac89,The Music Factory,Battle Creek,42.3192548,-85.1824269,geopy,West MI & Grand Rapids,0
 437e27ef,594beb50-0853-4e48-b3b9-b9ce1c3b72c9,594beb50-0853-4e48-b3b9-b9ce1c3b72c9,for KING & COUNTRY,2026-12-13,2bd6d012,Van Andel Arena,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 337c7031,d8e3cb61-107c-4098-ac1d-2e491494a364,d8e3cb61-107c-4098-ac1d-2e491494a364,Joey Cash,2026-12-13,1bdf1d10,Long Play,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
@@ -51670,7 +51673,11 @@ b7b81e2,e1340740-41fb-4d11-a0d6-14ef183b836e,e1340740-41fb-4d11-a0d6-14ef183b836
 237d6c73,6685f585-3c7f-4095-a7c3-195373d855b3,6685f585-3c7f-4095-a7c3-195373d855b3,Against the Grain,2026-12-12,2bdff4ae,TSDMAAC,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 1b71d174,522af65d-af66-4472-81bb-7ba595d2a817,522af65d-af66-4472-81bb-7ba595d2a817,Halloween,2026-12-12,13d63d39,Harpo's,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 137a4125,f10177e4-b7f7-4e63-92b6-c805c6cc54d6,f10177e4-b7f7-4e63-92b6-c805c6cc54d6,Nonpoint,2026-12-12,1bd635f0,The Machine Shop,Flint,43.0161693,-83.6900211,geopy,Other MI,15
+7b7bf2e4,84f33162-eeef-469d-a6f7-65aa8282cbb0,84f33162-eeef-469d-a6f7-65aa8282cbb0,JoeBig,2026-12-11,43d2d763,Elevation,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
+7b7bf2e0,ded99500-6787-4770-9991-db029d71c33e,ded99500-6787-4770-9991-db029d71c33e,Medicine Place,2026-12-11,43d2d763,Elevation,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 7b7042c8,ef372e3a-e738-4e03-b4a9-0d6165c1181b,ef372e3a-e738-4e03-b4a9-0d6165c1181b,Letdown.,2026-12-11,2bdff4ae,TSDMAAC,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
+737bf2e1,bfad21ad-c2fa-47f2-8d12-d9f9da8bbff1,bfad21ad-c2fa-47f2-8d12-d9f9da8bbff1,Truth,2026-12-11,43d2d763,Elevation,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
+6b7bf2e6,aead07ab-d93f-400c-b51f-bde24e02f953,aead07ab-d93f-400c-b51f-bde24e02f953,Dr. Ushūu,2026-12-11,43d2d763,Elevation,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 6b721a36,5c71fee2-fe75-4fb9-9b8f-e3a792d3bf35,5c71fee2-fe75-4fb9-9b8f-e3a792d3bf35,Initiate,2026-12-11,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 637e7ae7,f0cc8eb7-d333-4a06-b5cb-3a23538f9743,f0cc8eb7-d333-4a06-b5cb-3a23538f9743,Josh Johnson,2026-12-11,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 637baeff,f80defee-0ef7-4238-8558-3cd6e3e76ed8,f80defee-0ef7-4238-8558-3cd6e3e76ed8,Shara Nova,2026-12-11,53d2db6d,Charles H. Wright Museum,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
@@ -51678,6 +51685,7 @@ b7b81e2,e1340740-41fb-4d11-a0d6-14ef183b836e,e1340740-41fb-4d11-a0d6-14ef183b836
 53700729,88543892-2eef-4a6a-a84c-5b8502b80421,88543892-2eef-4a6a-a84c-5b8502b80421,Rick Springfield,2026-12-11,63d3da3b,Sound Board Theater,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 437c2f7f,3bf30073-ce4e-4207-88d2-ad83677b0387,3bf30073-ce4e-4207-88d2-ad83677b0387,Iyaz,2026-12-11,4bd16312,Diamondback Music Hall,Van Buren Township,42.2207982,-83.4841464,geopy,Metro Detroit,0
 43723fe3,52f7e7ff-2e09-47e0-87f3-edcd69b327ae,52f7e7ff-2e09-47e0-87f3-edcd69b327ae,Koyo,2026-12-11,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
+3b7bf0f8,a4c2a256-b5ee-4589-874b-065155c56533,a4c2a256-b5ee-4589-874b-065155c56533,FinalBossFight!,2026-12-11,bd5096a,The Green Door,Lansing,42.7338254,-84.5546295,geopy,Lansing,11
 237b884b,244f5a3d-d756-471b-8278-537d684f549a,244f5a3d-d756-471b-8278-537d684f549a,Heartsick,2026-12-11,1bd635f0,The Machine Shop,Flint,43.0161693,-83.6900211,geopy,Other MI,9
 237b8833,c806316f-6443-4e94-9d8b-52bde569d78f,c806316f-6443-4e94-9d8b-52bde569d78f,Quinlan Mauer,2026-12-11,73d66e19,The Old Miami,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,19
 1b7a4120,f10177e4-b7f7-4e63-92b6-c805c6cc54d6,f10177e4-b7f7-4e63-92b6-c805c6cc54d6,Nonpoint,2026-12-11,1bd635f0,The Machine Shop,Flint,43.0161693,-83.6900211,geopy,Other MI,15
@@ -51696,7 +51704,7 @@ b7f119e,f7cb79b4-2e37-4453-8e8c-d3a680ce19d0,f7cb79b4-2e37-4453-8e8c-d3a680ce19d
 7b7fea74,c33c2065-b1c3-4406-b066-d33a9e2ea71a,c33c2065-b1c3-4406-b066-d33a9e2ea71a,OneRepublic,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,7
 737feab1,6de0f914-3e60-4418-be3b-42e0feb6eb4d,6de0f914-3e60-4418-be3b-42e0feb6eb4d,Jason Derulo,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 6b7feab6,75b9caea-c639-4120-9391-05dbf15f30be,75b9caea-c639-4120-9391-05dbf15f30be,Freya Skye,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
-6b7feaaa,a9477b96-2c7d-4330-91d9-4bced40e4b9a,a9477b96-2c7d-4330-91d9-4bced40e4b9a,JYT,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
+6b7feaaa,a9477b96-2c7d-4330-91d9-4bced40e4b9a,a9477b96-2c7d-4330-91d9-4bced40e4b9a,JYT,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,2
 6b7bb60a,609a2ea3-f446-4e31-8eef-9f7591afb55a,609a2ea3-f446-4e31-8eef-9f7591afb55a,Alex Warren,2026-12-08,bdf0522,Ray's Hometown Bar,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,8
 637feac3,0638ba22-040f-438d-83a5-9b670c4adaf5,0638ba22-040f-438d-83a5-9b670c4adaf5,Ludacris,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,11
 637feab7,acd1a23c-eba0-4d76-8b92-109d404d5531,acd1a23c-eba0-4d76-8b92-109d404d5531,Bella Kay,2026-12-08,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
@@ -51965,7 +51973,7 @@ b7d61a6,4d4af9d3-3775-4f87-8f7c-abc198a64018,4d4af9d3-3775-4f87-8f7c-abc198a6401
 4b74e7be,47b8b42a-96e8-46fa-9ea6-70c5136ae971,47b8b42a-96e8-46fa-9ea6-70c5136ae971,Saosin,2026-11-14,3d63def,Majestic Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,17
 437d5b1f,66e7121a-2fd6-4635-a116-61c70306fbea,66e7121a-2fd6-4635-a116-61c70306fbea,Frontier Ruckus,2026-11-14,5bd63f34,Magic Bag,Ferndale,42.4605917,-83.1346478,geopy,Metro Detroit,16
 437cfb8b,fcd96c03-d107-4071-911d-62f78cd632bb,fcd96c03-d107-4071-911d-62f78cd632bb,Braxton Keith,2026-11-14,2bd6d012,Van Andel Arena,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
-4374e7b7,6f0777a9-50f2-4577-966d-de0943b0b766,6f0777a9-50f2-4577-966d-de0943b0b766,Like Moths to Flames,2026-11-14,3d63def,Majestic Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
+4374e7b7,6f0777a9-50f2-4577-966d-de0943b0b766,6f0777a9-50f2-4577-966d-de0943b0b766,Like Moths to Flames,2026-11-14,3d63def,Majestic Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,7
 4374e7ab,c62afc98-8596-4532-a1dd-bc1a595c927e,c62afc98-8596-4532-a1dd-bc1a595c927e,Silent Planet,2026-11-14,3d63def,Majestic Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 3b714c2c,dd91eb4b-6d08-4c14-9eb2-197a02a35f6c,dd91eb4b-6d08-4c14-9eb2-197a02a35f6c,Manchester Orchestra,2026-11-14,13de01f1,Masonic Jack White Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,18
 337d5c1d,8e24c0d7-53aa-4504-8eb2-16dd85969b1a,8e24c0d7-53aa-4504-8eb2-16dd85969b1a,The Boy Detective,2026-11-14,3bd7a828,Small's,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,17
@@ -53068,7 +53076,7 @@ b7ff10e,9655c8f2-e195-427c-8d7e-34e845308e6b,9655c8f2-e195-427c-8d7e-34e845308e6
 3b7e4038,c76dd1b2-b35f-48c6-89e3-09dadb67284c,c76dd1b2-b35f-48c6-89e3-09dadb67284c,Pokey LaFarge,2026-09-16,13d00929,Bell's Back Room,Kalamazoo,42.291707,-85.5872286,geopy,West MI & Grand Rapids,0
 3372b065,4b005b3f-0c17-4b07-b2e3-82b09b6650e3,4b005b3f-0c17-4b07-b2e3-82b09b6650e3,Kaonashi,2026-09-16,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,8
 2b72b066,9b4f5865-eeba-4b00-9b54-d3c2ec9fbdf9,9b4f5865-eeba-4b00-9b54-d3c2ec9fbdf9,The Callous Daoboys,2026-09-16,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,12
-237e50c3,4ba1bd10-44fb-4335-a295-37f26c8a5f37,4ba1bd10-44fb-4335-a295-37f26c8a5f37,Novelists,2026-09-16,3bd0e014,GLC Live at 20 Monroe,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
+237e50c3,4ba1bd10-44fb-4335-a295-37f26c8a5f37,4ba1bd10-44fb-4335-a295-37f26c8a5f37,NOVELISTS,2026-09-16,3bd0e014,GLC Live at 20 Monroe,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 2372b05f,8221af92-1d5e-4150-8bb2-e6e2e402c228,8221af92-1d5e-4150-8bb2-e6e2e402c228,Wielded Steel,2026-09-16,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 2372b05b,52716ea9-a33f-4e00-aaec-4a2fd68fb121,52716ea9-a33f-4e00-aaec-4a2fd68fb121,Girl of Glass,2026-09-16,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,10
 137e99b9,c733c4e6-22a2-499d-ace7-17b832356aff,c733c4e6-22a2-499d-ace7-17b832356aff,Gary Clark Jr.,2026-09-16,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
@@ -53099,6 +53107,7 @@ b7ff10e,9655c8f2-e195-427c-8d7e-34e845308e6b,9655c8f2-e195-427c-8d7e-34e845308e6
 137e611d,85e4c862-bafe-48a2-a7af-b87cc3d8a7f3,85e4c862-bafe-48a2-a7af-b87cc3d8a7f3,Shiner,2026-09-14,3bd7a828,Small's,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,13
 b4b595e,93820dd4-86f7-4541-800f-ceca10d32925,93820dd4-86f7-4541-800f-ceca10d32925,Kami Kehoe,2026-09-13,3d6c953,Pine Knob Music Theatre,Clarkston,42.735863,-83.4188304,geopy,Metro Detroit,9
 7b4b66bc,854a1807-025b-42a8-ba8c-2a39717f1d25,854a1807-025b-42a8-ba8c-2a39717f1d25,Breaking Benjamin,2026-09-13,3d6c953,Pine Knob Music Theatre,Clarkston,42.735863,-83.4188304,geopy,Metro Detroit,18
+6b7bf232,fb4eb4e2-3495-4570-a197-a3af84089187,fb4eb4e2-3495-4570-a197-a3af84089187,Mauled,2026-09-13,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 637e7e7f,6301cda3-f614-4501-a1c4-b19b27c2efac,6301cda3-f614-4501-a1c4-b19b27c2efac,LP,2026-09-13,3d63def,Majestic Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,13
 5b7e2338,b463a831-8ea0-40c4-9a56-34cfe0896931,b463a831-8ea0-40c4-9a56-34cfe0896931,Carnifex,2026-09-13,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,0
 4b74db3e,eb55f2c5-e7dc-4697-9ed7-864438d10eb6,eb55f2c5-e7dc-4697-9ed7-864438d10eb6,All Shall Perish,2026-09-13,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,12
@@ -53566,7 +53575,7 @@ b497d32,de11b037-d880-40e0-8901-0397c768c457,de11b037-d880-40e0-8901-0397c768c45
 3370685d,82fd64c3-2f95-4dfa-a6cc-a75005005c55,82fd64c3-2f95-4dfa-a6cc-a75005005c55,Buddy Jewell,2026-08-19,3bd4ecd0,McMorran Place Theatre,Port Huron,42.9760854,-82.4333742,geopy,Other MI,0
 1b71399c,831863a1-26dc-4058-9cb3-1e30493dd854,831863a1-26dc-4058-9cb3-1e30493dd854,The Biscuit Merchant,2026-08-19,33d224a9,The Sanctuary,Hamtramck,42.3928151,-83.0496438,geopy,Metro Detroit,5
 1373b1cd,86d89182-9364-4e05-a5af-d69639ba2c73,86d89182-9364-4e05-a5af-d69639ba2c73,Ally Venable,2026-08-19,4bd3db0a,The Token Lounge,Westland,42.3238056,-83.4005321,geopy,Metro Detroit,11
-b72a1da,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,Todd Rundgren,2026-08-18,23d3d80b,Temple Theatre,Saginaw,43.4200387,-83.9490365,geopy,Other MI,0
+b72a1da,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,Todd Rundgren,2026-08-18,23d3d80b,Temple Theatre,Saginaw,43.4200387,-83.9490365,geopy,Other MI,27
 6370222b,5263ef58-2c3d-40be-9146-d8192001f905,5263ef58-2c3d-40be-9146-d8192001f905,Chance Peña,2026-08-18,3d63def,Majestic Theatre,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,21
 3371d0cd,5d27a55a-5731-4ef5-a3ad-d5b44251db0f,5d27a55a-5731-4ef5-a3ad-d5b44251db0f,JP Saxe,2026-08-18,13d55569,Little Caesars Arena,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,5
 2b70e822,ede7c451-6309-4751-8ce0-cde337483b89,ede7c451-6309-4751-8ce0-cde337483b89,comehelpglo,2026-08-18,33dff4ad,Catacombs,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,26
@@ -53575,7 +53584,7 @@ b72a1da,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5
 1b7189d8,67976cde-e6c4-477f-9e99-949f69e3cb3b,67976cde-e6c4-477f-9e99-949f69e3cb3b,Devon Allman,2026-08-18,73d6ca29,The Ark,Ann Arbor,42.2813722,-83.7484616,geopy,Ann Arbor,0
 1b7189c8,2c96cf87-582b-499a-893a-b851383d4a0d,2c96cf87-582b-499a-893a-b851383d4a0d,GA‐20,2026-08-18,73d6ca29,The Ark,Ann Arbor,42.2813722,-83.7484616,geopy,Ann Arbor,0
 63700adf,be259f80-096e-4dc1-8933-d60a8cf3bc69,be259f80-096e-4dc1-8933-d60a8cf3bc69,Kameron Marlowe,2026-08-17,13d3e1f9,Armada Fairgrounds,Armada,42.8441964,-82.8843722,geopy,Metro Detroit,0
-5371dba9,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,Todd Rundgren,2026-08-17,5bd58be8,Bell's Eccentric Cafe,Kalamazoo,42.291707,-85.5872286,geopy,West MI & Grand Rapids,3
+5371dba9,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d,Todd Rundgren,2026-08-17,5bd58be8,Bell's Eccentric Cafe,Kalamazoo,42.291707,-85.5872286,geopy,West MI & Grand Rapids,27
 4b744772,79df188a-758e-4de3-8dc3-6395be562c35,79df188a-758e-4de3-8dc3-6395be562c35,Cheem,2026-08-17,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 43744773,d35f84b8-122e-491b-9490-a817a245e172,d35f84b8-122e-491b-9490-a817a245e172,Footballhead,2026-08-17,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,0
 2b744482,242b35ec-765c-478c-9b65-8d18d1849bae,242b35ec-765c-478c-9b65-8d18d1849bae,Greyhaven,2026-08-17,73d7ea95,The Pyramid Scheme,Grand Rapids,42.9632425,-85.6678639,geopy,West MI & Grand Rapids,15
@@ -54919,7 +54928,7 @@ b7629ae,d942f71b-09d3-406c-8f7d-c52eba3135c1,d942f71b-09d3-406c-8f7d-c52eba3135c
 537493b5,04bb4b4f-538c-4e54-bc1e-594825bde32a,04bb4b4f-538c-4e54-bc1e-594825bde32a,Koffin Kats,2026-06-17,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,16
 5372ff4d,0b7af1a3-9ad7-4955-a6a2-77c9095bdf50,0b7af1a3-9ad7-4955-a6a2-77c9095bdf50,Billy Marchiafava,2026-06-17,5bd63f34,Magic Bag,Ferndale,42.4605917,-83.1346478,geopy,Metro Detroit,0
 4b4a8f82,e68b06a4-d47f-432e-89d8-db43c48a2726,e68b06a4-d47f-432e-89d8-db43c48a2726,Sammy Hagar,2026-06-17,33d6c469,Soaring Eagle Casino,Mount Pleasant,43.597646,-84.7668495,geopy,West MI & Grand Rapids,17
-4376436b,4ba1bd10-44fb-4335-a295-37f26c8a5f37,4ba1bd10-44fb-4335-a295-37f26c8a5f37,Novelists,2026-06-17,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,7
+4376436b,4ba1bd10-44fb-4335-a295-37f26c8a5f37,4ba1bd10-44fb-4335-a295-37f26c8a5f37,NOVELISTS,2026-06-17,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,7
 4372ff4f,6a0fa796-7ef1-4e48-bbd5-2c6383ac42f3,6a0fa796-7ef1-4e48-bbd5-2c6383ac42f3,Scoochie Boochie,2026-06-17,5bd63f34,Magic Bag,Ferndale,42.4605917,-83.1346478,geopy,Metro Detroit,0
 33742c51,9a2184d8-324d-4942-919d-2c545031caa4,9a2184d8-324d-4942-919d-2c545031caa4,sullvn,2026-06-17,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,2
 334a8825,88543892-2eef-4a6a-a84c-5b8502b80421,88543892-2eef-4a6a-a84c-5b8502b80421,Rick Springfield,2026-06-17,33d6c469,Soaring Eagle Casino,Mount Pleasant,43.597646,-84.7668495,geopy,West MI & Grand Rapids,8
@@ -56958,7 +56967,7 @@ b4ba1d6,1a89e030-21d2-4019-a003-ee0796d93ff0,1a89e030-21d2-4019-a003-ee0796d93ff
 3b4c5cd8,6aa4e440-9414-407a-a24d-2ef1f13bc4e3,6aa4e440-9414-407a-a24d-2ef1f13bc4e3,Orquesta Sinfónica de Minería,2026-01-21,73d272a9,Hill Auditorium,Ann Arbor,42.2813722,-83.7484616,geopy,Ann Arbor,5
 b744d46,1df24272-f497-4889-83d5-ee1d7fb1923f,1df24272-f497-4889-83d5-ee1d7fb1923f,Audrey Drypen,2026-01-20,3dff5b7,Battle Alley,Holly,42.7919727,-83.6277255,geopy,Other MI,0
 5b4a2730,c255120b-edfe-4163-b50f-12e2f866e878,c255120b-edfe-4163-b50f-12e2f866e878,Rosasharin,2026-01-20,23d4c0cf,Refuge Skateshop,Dearborn,42.3222599,-83.1763145,geopy,Metro Detroit,0
-434a2f6f,520b3730-4f29-465e-9003-0bee3cb3e5f4,520b3730-4f29-465e-9003-0bee3cb3e5f4,I Promised the World,2026-01-20,23d4c0cf,Refuge Skateshop,Dearborn,42.3222599,-83.1763145,geopy,Metro Detroit,0
+434a2f6f,520b3730-4f29-465e-9003-0bee3cb3e5f4,520b3730-4f29-465e-9003-0bee3cb3e5f4,I Promised the World,2026-01-20,23d4c0cf,Refuge Skateshop,Dearborn,42.3222599,-83.1763145,geopy,Metro Detroit,8
 b4ee5c2,3377f3bb-60fc-4403-aea9-7e800612e060,3377f3bb-60fc-4403-aea9-7e800612e060,Halsey,2026-01-18,6bd6ca22,The Fillmore Detroit,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,31
 434fe317,33243fef-ce1a-4ba7-a81e-ec72e4c5029a,33243fef-ce1a-4ba7-a81e-ec72e4c5029a,Snow Strippers,2026-01-18,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,30
 3b4fc058,c076d6c6-1111-473d-8394-ce77f1c3bc1f,c076d6c6-1111-473d-8394-ce77f1c3bc1f,Anna Luna,2026-01-18,4bd62b86,Saint Andrew's Hall,Detroit,42.3315509,-83.0466403,geopy,Metro Detroit,8
