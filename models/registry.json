@@ -456,5 +456,97 @@
     "current_model_test_auc": 0.749,
     "promoted": true,
     "promotion_reason": "promoted: test ROC-AUC 0.749 vs current model 0.749 and baseline 0.596"
+  },
+  {
+    "target": "returned_12mo",
+    "version": "20261221-201339",
+    "trained_on": "2026-12-21",
+    "model": "logreg",
+    "setting": 0.1,
+    "features": [
+      "prior_mi_visits",
+      "months_since_prev_visit",
+      "past_return_rate",
+      "regions_played_before",
+      "shows_in_visit",
+      "set_length",
+      "played_venue_before",
+      "main_region",
+      "season",
+      "top_genre"
+    ],
+    "rows": {
+      "train": 17069,
+      "valid": 3468,
+      "test": 12652
+    },
+    "test_metrics": {
+      "n": 12652,
+      "yes_rate": 0.394,
+      "precision_yes": 0.557,
+      "recall_yes": 0.652,
+      "f1_yes": 0.601,
+      "roc_auc": 0.705,
+      "pr_auc": 0.603,
+      "precision_top10pct": 0.713
+    },
+    "baseline_test_metrics": {
+      "n": 12652,
+      "yes_rate": 0.394,
+      "precision_yes": 0.463,
+      "recall_yes": 0.819,
+      "f1_yes": 0.592,
+      "roc_auc": 0.601,
+      "pr_auc": 0.45
+    },
+    "current_model_test_auc": 0.705,
+    "promoted": true,
+    "promotion_reason": "promoted: test ROC-AUC 0.705 vs current model 0.705 and baseline 0.601"
+  },
+  {
+    "target": "new_region",
+    "version": "20261221-201342",
+    "trained_on": "2026-12-21",
+    "model": "xgboost",
+    "setting": 3,
+    "features": [
+      "prior_mi_visits",
+      "months_since_prev_visit",
+      "past_return_rate",
+      "regions_played_before",
+      "shows_in_visit",
+      "set_length",
+      "played_venue_before",
+      "main_region",
+      "season",
+      "top_genre"
+    ],
+    "rows": {
+      "train": 7104,
+      "valid": 1230,
+      "test": 4980
+    },
+    "test_metrics": {
+      "n": 4980,
+      "yes_rate": 0.545,
+      "precision_yes": 0.749,
+      "recall_yes": 0.688,
+      "f1_yes": 0.717,
+      "roc_auc": 0.75,
+      "pr_auc": 0.771,
+      "precision_top10pct": 0.851
+    },
+    "baseline_test_metrics": {
+      "n": 4980,
+      "yes_rate": 0.545,
+      "precision_yes": 0.635,
+      "recall_yes": 0.612,
+      "f1_yes": 0.623,
+      "roc_auc": 0.595,
+      "pr_auc": 0.6
+    },
+    "current_model_test_auc": 0.75,
+    "promoted": true,
+    "promotion_reason": "promoted: test ROC-AUC 0.75 vs current model 0.75 and baseline 0.595"
   }
 ]

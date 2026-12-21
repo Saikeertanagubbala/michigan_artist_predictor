@@ -1,9 +1,9 @@
 artist_key,artist_name,why_local,total_mi_shows,shows_last_12mo,shows_prev_12mo,change_vs_prev_year,regions_last_12mo,n_regions_last_12mo,last_show,last_city,last_venue
 13ab5a6a-8f08-493d-a705-d7473f6661e7,SimplyDogpack,41 MI shows in 12 months,45,41,3,38,Other MI,1,2026-10-31,Swartz Creek,Twitch (Live Stream)
 775a0e36-42da-44e7-b735-538a7e3b5824,Addicus,31 MI shows in 12 months,99,28,24,4,"Ann Arbor, Lansing, Metro Detroit, Northern MI, West MI & Grand Rapids",5,2026-12-06,Calumet,Kitschy Spirit Records
+5c6019ed-77d8-4364-a8a6-692fdc066a4a,isle royal mining co.,21 MI shows in 12 months,21,21,0,21,Northern MI,1,2026-12-12,Hancock,The Orpheum Theater
 c806316f-6443-4e94-9d8b-52bde569d78f,Quinlan Mauer,21 MI shows in 12 months,30,21,9,12,"Ann Arbor, Metro Detroit, Other MI, West MI & Grand Rapids",4,2026-12-11,Detroit,The Old Miami
-5c6019ed-77d8-4364-a8a6-692fdc066a4a,isle royal mining co.,17 MI shows in 12 months,17,17,0,17,Northern MI,1,2026-11-15,Mohawk,Calumet Air Force Station
-2478dcb3-2b47-4125-a309-e6ff56c5e759,STARDAWG,16 MI shows in 12 months,18,15,3,12,Northern MI,1,2026-10-17,Hancock,Mont Ripley Ski Area
+2478dcb3-2b47-4125-a309-e6ff56c5e759,STARDAWG,16 MI shows in 12 months,19,16,3,13,Northern MI,1,2026-12-12,Hancock,The Orpheum Theater
 9f620fa0-dba3-4869-a001-a7450f129f0d,Weber,14 MI shows in 12 months,16,14,2,12,Northern MI,1,2026-11-13,Hancock,Hancock Funeral Home
 736db628-3265-4463-ad70-05c6ee085391,scribbler,13 MI shows in 12 months,13,13,0,13,"Ann Arbor, Lansing, Metro Detroit",3,2026-10-14,Ann Arbor,WCBN Radio
 9a8ac837-a0e0-4a56-a1cf-b677759a44e2,Sponge,13 MI shows in 12 months,90,11,7,4,"Metro Detroit, Northern MI, Other MI, West MI & Grand Rapids",4,2026-08-29,Kalamazoo,Honor Credit Union Baseball Stadium
@@ -13,50 +13,52 @@ c6c96b55-4874-483b-99b2-443c2d44a375,The Erly,9 MI shows in 12 months,13,9,0,9,"
 f3774620-21b9-4fcd-9c2c-999048619323,The Cabinet Under the Stairs,9 MI shows in 12 months,11,9,2,7,West MI & Grand Rapids,1,2026-10-02,Muskegon,The Corner
 15b973ab-0b49-44a8-8742-1b3b5fceda62,Jack Droppers & the Best Intentions,18 MI shows in 12 months,86,9,3,6,"Metro Detroit, West MI & Grand Rapids",2,2026-12-05,Grand Rapids,The Pyramid Scheme
 91faa7c5-c219-44d7-a07e-fa4ed6b22199,Dauzat St. Marie,14 MI shows in 12 months,29,9,6,3,"Metro Detroit, Northern MI, Other MI, West MI & Grand Rapids",4,2026-09-16,Lake Orion,20 Front Street
-54b1ecc0-3745-446d-a7b8-625bb02e3410,Mighty Big Rig,11 MI shows in 12 months,42,9,8,1,"Metro Detroit, West MI & Grand Rapids",2,2026-09-19,Grand Rapids,Billy's Lounge
+54b1ecc0-3745-446d-a7b8-625bb02e3410,Mighty Big Rig,11 MI shows in 12 months,42,9,7,2,"Metro Detroit, West MI & Grand Rapids",2,2026-09-19,Grand Rapids,Billy's Lounge
 89ec8338-c6a8-4fa4-ac32-f4a5701aa522,Never the Crash,14 MI shows in 12 months,47,9,11,-2,"Metro Detroit, Other MI",2,2026-12-16,Royal Oak,Rock & Brews
+8e24c0d7-53aa-4504-8eb2-16dd85969b1a,The Boy Detective,18 MI shows in 12 months,36,9,14,-5,"Metro Detroit, West MI & Grand Rapids",2,2026-12-18,Detroit,The Magic Stick
 1df24272-f497-4889-83d5-ee1d7fb1923f,Audrey Drypen,27 MI shows in 12 months,32,9,23,-14,"Metro Detroit, Other MI",2,2026-08-01,Waterford,Built Local Podcast Studio
 08f37133-151e-4c70-bfdb-416c75f6eb8f,Joyful Forfeit,8 MI shows in 12 months,9,8,0,8,"Ann Arbor, Lansing, Metro Detroit, West MI & Grand Rapids",4,2026-11-02,Hamtramck,Small's
 6ffd0288-c27b-4d21-b4b8-b33e61a0f77e,The Idiot Kids,10 MI shows in 12 months,32,8,7,1,"Ann Arbor, Metro Detroit",2,2026-11-06,Ferndale,The Loving Touch
 fa083070-1247-4ff0-8250-c426350bc994,Entries,11 MI shows in 12 months,16,8,8,0,Metro Detroit,1,2026-11-12,Detroit,TSDMAAC
-8e24c0d7-53aa-4504-8eb2-16dd85969b1a,The Boy Detective,18 MI shows in 12 months,35,8,14,-6,"Metro Detroit, West MI & Grand Rapids",2,2026-11-14,Hamtramck,Small's
 fdb412ac-79ca-4144-a019-b446e5855ec1,FØUNDATIØN,7 MI shows in 12 months,7,7,0,7,Other MI,1,2026-07-23,Swartz Creek,Twitch (Live Stream)
 244f5a3d-d756-471b-8278-537d684f549a,Heartsick,12 MI shows in 12 months,31,7,2,5,"Lansing, Metro Detroit, Other MI, West MI & Grand Rapids",4,2026-12-13,Buchanan,The Loading Dock
-a4c2a256-b5ee-4589-874b-065155c56533,FinalBossFight!,7 MI shows in 12 months,12,7,4,3,"Lansing, Metro Detroit, Other MI, West MI & Grand Rapids",4,2026-12-11,Lansing,The Green Door
+9fa804bb-d15c-46ff-a1d0-a3f0949a764e,Domestic Problems,8 MI shows in 12 months,48,7,3,4,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-12-19,Grand Rapids,The Intersection
 e95366c6-68ce-4b6d-99b4-354c0f882a5d,Don Was and the Pan-Detroit Ensemble,10 MI shows in 12 months,13,7,5,2,"Ann Arbor, Metro Detroit, Northern MI",3,2026-10-06,Traverse City,The Alluvion
 28f93e8a-43fa-4cfb-aea5-11252ff937ab,The Verve Pipe,12 MI shows in 12 months,67,7,9,-2,"Ann Arbor, Metro Detroit, Other MI, West MI & Grand Rapids",4,2026-11-25,Three Oaks,Acorn Theater
 fb23dd87-d625-46ff-b218-8885cce2e810,Robert Janz,23 MI shows in 12 months,81,7,11,-4,"Lansing, Other MI, West MI & Grand Rapids",3,2026-09-27,Clinton,Clinton Upper Elementary School
-c62327d3-df81-46ce-bd94-5bd3040f8699,GRiZ,6 MI shows in 12 months,19,6,0,6,"Metro Detroit, West MI & Grand Rapids",2,2026-06-28,Rothbury,Double JJ Ranch
+703ceeef-54c3-48e8-84dd-112868a302ad,Tollways,6 MI shows in 12 months,6,6,0,6,Northern MI,1,2026-12-18,Hancock,The Orpheum Theater
 b051f8a8-3231-4a8f-a4f1-75fec2f05bd6,McGuire Ellinger,6 MI shows in 12 months,6,6,0,6,"Ann Arbor, Lansing, Metro Detroit",3,2026-11-04,Lansing,The Green Door
 f10177e4-b7f7-4e63-92b6-c805c6cc54d6,Nonpoint,9 MI shows in 12 months,57,6,1,5,"Lansing, Metro Detroit, Other MI, West MI & Grand Rapids",4,2026-12-13,Buchanan,The Loading Dock
-fd59807b-482d-44cc-a3ea-51f69b4d681c,D Bloc,7 MI shows in 12 months,17,6,2,4,"Metro Detroit, West MI & Grand Rapids",2,2026-11-06,Grand Rapids,Four Star Theatre
-9fa804bb-d15c-46ff-a1d0-a3f0949a764e,Domestic Problems,8 MI shows in 12 months,47,6,3,3,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-08-07,Ada,Legacy Park Ampitheater
+70a692bb-dbd3-440a-af7b-c82e5e1389b2,Mustard Plug,19 MI shows in 12 months,131,6,3,3,"Metro Detroit, West MI & Grand Rapids",2,2026-12-18,Detroit,The Magic Stick
+d2b83114-af3e-4397-b570-10d81f1dd650,Trans‐Siberian Orchestra,6 MI shows in 12 months,58,6,4,2,"Metro Detroit, West MI & Grand Rapids",2,2026-12-23,Detroit,Little Caesars Arena
+a4c2a256-b5ee-4589-874b-065155c56533,FinalBossFight!,7 MI shows in 12 months,12,6,5,1,"Lansing, Metro Detroit, Other MI, West MI & Grand Rapids",4,2026-12-11,Lansing,The Green Door
 49807ee5-0761-40b3-9726-0fb8e7f7a053,Faintly Macabre,7 MI shows in 12 months,12,6,5,1,West MI & Grand Rapids,1,2026-12-12,Grand Rapids,The Pyramid Scheme
 211be864-3ac9-4c0b-8475-4a5166c2bf9b,Custodians,18 MI shows in 12 months,25,6,16,-10,Metro Detroit,1,2026-09-26,Ferndale,DIY Street Fair
 8e9516ba-f417-47dd-a8a5-8998b94553f8,Candlebox,6 MI shows in 12 months,29,5,0,5,"Metro Detroit, Northern MI, Other MI, West MI & Grand Rapids",4,2026-10-18,Detroit,The Fillmore Detroit
 7a1eb805-2242-4daa-bd90-c1ed350e2e48,Insane Clown Posse,6 MI shows in 12 months,41,5,1,4,"Metro Detroit, Northern MI, Other MI",3,2026-10-31,Detroit,Masonic Temple Theatre
 1b09e72f-374a-42aa-8bf7-4eb4b2b6eb59,Eva Under Fire,12 MI shows in 12 months,34,5,1,4,"Metro Detroit, Other MI, West MI & Grand Rapids",3,2026-11-28,Wyandotte,District 142
+56a6f0a7-cb01-4f57-8049-4dc79b919134,Liquid Mike,6 MI shows in 12 months,8,5,1,4,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-08-29,Marquette,LoveMarq
 059041a5-450a-49f5-a087-e2521c2b7a9a,Gooseberry,6 MI shows in 12 months,9,5,1,4,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-07-18,Beaver Island,Beaver Island Hideaway Campground
-56a6f0a7-cb01-4f57-8049-4dc79b919134,Liquid Mike,6 MI shows in 12 months,8,5,2,3,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-08-29,Marquette,LoveMarq
-70a692bb-dbd3-440a-af7b-c82e5e1389b2,Mustard Plug,19 MI shows in 12 months,130,5,3,2,"Metro Detroit, West MI & Grand Rapids",2,2026-08-29,Muskegon,Heritage Landing
 822e92ef-72ea-42e0-9af1-b987816b487a,Buckcherry,9 MI shows in 12 months,42,5,3,2,"Lansing, Metro Detroit, Northern MI, West MI & Grand Rapids",4,2026-08-29,Kalamazoo,Honor Credit Union Baseball Stadium
+fd59807b-482d-44cc-a3ea-51f69b4d681c,D Bloc,7 MI shows in 12 months,17,5,3,2,"Metro Detroit, West MI & Grand Rapids",2,2026-11-06,Grand Rapids,Four Star Theatre
 bf0961d5-91f4-4a0f-8b53-57098a11eec5,Endless Vacation,8 MI shows in 12 months,9,5,4,1,Metro Detroit,1,2026-07-01,Hamtramck,The Sanctuary
 e56637af-b18b-46b5-b31b-45bae0449f0d,Ally the Piper,7 MI shows in 12 months,9,5,4,1,"Ann Arbor, Metro Detroit, West MI & Grand Rapids",3,2026-08-12,Grand Rapids,The Pyramid Scheme
+518871f5-f8e6-49a2-b36e-22eed00d891b,Sonic Distance,7 MI shows in 12 months,23,5,5,0,"Ann Arbor, Metro Detroit",2,2026-11-02,New Hudson,New Hudson Inn
 14b0b317-188e-4d8a-9fa3-4885af8c085f,Baazlvaat,7 MI shows in 12 months,19,5,5,0,"Ann Arbor, Metro Detroit",2,2026-08-25,Hamtramck,The Sanctuary
-518871f5-f8e6-49a2-b36e-22eed00d891b,Sonic Distance,7 MI shows in 12 months,23,5,6,-1,"Ann Arbor, Metro Detroit",2,2026-11-02,New Hudson,New Hudson Inn
-ea57fadb-16f2-48e6-969e-5e2f021c89ce,Sean Anthony Sullivan,18 MI shows in 12 months,40,5,17,-12,"Lansing, Metro Detroit, West MI & Grand Rapids",3,2026-09-04,Detroit,Cadieux Cafe
+ea57fadb-16f2-48e6-969e-5e2f021c89ce,Sean Anthony Sullivan,18 MI shows in 12 months,40,5,16,-11,"Lansing, Metro Detroit, West MI & Grand Rapids",3,2026-09-04,Detroit,Cadieux Cafe
 99157735-2e7c-4c43-9338-8897a672712f,Syphoned,9 MI shows in 12 months,19,4,0,4,Metro Detroit,1,2026-08-29,Detroit,The Corless Crib
 cbf882cd-5fb3-4324-b212-32ed0b985ba8,Twiztid,7 MI shows in 12 months,57,4,2,2,"Ann Arbor, Lansing, Metro Detroit, Northern MI",4,2026-10-30,Detroit,Saint Andrew's Hall
 88543892-2eef-4a6a-a84c-5b8502b80421,Rick Springfield,6 MI shows in 12 months,37,4,2,2,"Metro Detroit, Other MI, West MI & Grand Rapids",3,2026-12-11,Detroit,Sound Board Theater
 30480808-4c03-432c-9e94-dd3b12d4e127,Red Elvises,9 MI shows in 12 months,29,4,2,2,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-07-30,Grosse Ile Township,Private Venue
 b9bdc8af-9641-4958-8eb3-1bead9ff632d,Chase Matthew,6 MI shows in 12 months,14,4,2,2,"Northern MI, West MI & Grand Rapids",2,2026-08-09,Hastings,Barry County Fairgrounds
-d2b83114-af3e-4397-b570-10d81f1dd650,Trans‐Siberian Orchestra,6 MI shows in 12 months,56,4,4,0,"Metro Detroit, West MI & Grand Rapids",2,2026-12-06,Grand Rapids,Van Andel Arena
 c6d2cbdf-30e7-4233-a1b4-e892f116ada1,The Suicide Machines,6 MI shows in 12 months,32,4,4,0,"Metro Detroit, West MI & Grand Rapids",2,2026-12-04,Detroit,The Fillmore Detroit
 36f0e233-0d56-47d7-bd59-1f3203d40304,The Reverend Peyton’s Big Damn Band,8 MI shows in 12 months,59,4,4,0,West MI & Grand Rapids,1,2026-11-19,Kalamazoo,Bell's Back Room
 328676f3-76ac-40df-b154-31e6f533286a,Great White,6 MI shows in 12 months,34,4,4,0,"Metro Detroit, Northern MI, West MI & Grand Rapids",3,2026-07-25,Sterling Heights,Dodge Park Amphitheatre
+c62327d3-df81-46ce-bd94-5bd3040f8699,GRiZ,6 MI shows in 12 months,21,4,4,0,"Metro Detroit, West MI & Grand Rapids",2,2026-12-19,Detroit,Masonic Temple Theatre
 b9e99b79-ea52-48c3-920a-7bfcf8098a58,Michigander,12 MI shows in 12 months,58,4,4,0,"Metro Detroit, West MI & Grand Rapids",2,2026-12-05,Grand Rapids,The Pyramid Scheme
 199596a3-a1af-49f8-8795-259eff8461fb,Greensky Bluegrass,11 MI shows in 12 months,61,4,5,-1,"Ann Arbor, Other MI, West MI & Grand Rapids",3,2026-08-29,Ionia,Ionia County Fairgrounds
 8ee5fb89-8cfc-4811-97ba-31c7b08d8a40,Here Come the Mummies,9 MI shows in 12 months,58,4,5,-1,"Lansing, Metro Detroit, West MI & Grand Rapids",3,2026-10-09,Muskegon,Frauenthal Center for Performing Arts
+0dcd4b84-8c8d-4aab-92bb-2c59cba111ae,Prostitute,16 MI shows in 12 months,44,4,5,-1,Metro Detroit,1,2026-12-20,Detroit,El Club
 25040e3f-1711-4476-8615-4e109f878b12,Joe Hertler & the Rainbow Seekers,12 MI shows in 12 months,69,4,6,-2,"Ann Arbor, West MI & Grand Rapids",2,2026-09-25,Kalamazoo,Bell's Beer Garden
 e491fae8-3a5a-438e-8368-925753fb41a1,Ted Nugent,11 MI shows in 12 months,38,4,7,-3,"Metro Detroit, Other MI",2,2026-07-25,Farwell,Liberty Mountain Event Venue
 4f8e5bff-61a7-4c14-9968-d38524738788,Koi No Yokan – A Deftones Tribute,8 MI shows in 12 months,13,4,7,-3,"Metro Detroit, Other MI",2,2026-11-12,Royal Oak,Rock & Brews
@@ -65,7 +67,7 @@ b5bd9f88-962e-4730-84a7-795592ba42e8,Silversun Pickups,8 MI shows in 12 months,1
 59bc9caa-5700-4c77-9ab7-f089aa7a357f,Dawes,6 MI shows in 12 months,21,3,0,3,"Ann Arbor, Metro Detroit, West MI & Grand Rapids",3,2026-07-23,Detroit,The Fillmore Detroit
 21e3292e-dac8-4609-b57d-402f926aa41f,Daughtry,6 MI shows in 12 months,28,3,1,2,"Metro Detroit, Northern MI",2,2026-08-21,Escanaba,Upper Peninsula State Fairgrounds
 87a73cf0-ebdf-483d-8b5a-3db1e5e72122,Drowning Pool,6 MI shows in 12 months,25,3,1,2,"Metro Detroit, Northern MI, Other MI",3,2026-10-23,Flint,The Machine Shop
-eaf440f3-0fc2-4059-92a6-8792723a20c1,Never Ending Game,6 MI shows in 12 months,19,3,1,2,Metro Detroit,1,2026-09-19,Clinton Township,Edgemen Screenprinting & Embroidery
+afc1cb3b-0808-47ba-b806-eb7812038d08,J. Navarro & the Traitors,9 MI shows in 12 months,38,3,1,2,"Metro Detroit, West MI & Grand Rapids",2,2026-12-18,Detroit,The Magic Stick
 b18bc9c4-6f22-4f1b-a918-e9c86a39fe7a,10 Years,8 MI shows in 12 months,30,3,2,1,"Northern MI, Other MI, West MI & Grand Rapids",3,2026-07-24,Flint,The Machine Shop
 b9ca7096-68de-455f-8a36-1f1ebb2abf2a,Escape the Fate,6 MI shows in 12 months,28,3,2,1,"Metro Detroit, West MI & Grand Rapids",2,2026-10-11,Detroit,The Fillmore Detroit
 f8554ddb-eac4-42f8-959a-b3a8c1843718,Beetlebat,6 MI shows in 12 months,14,3,2,1,West MI & Grand Rapids,1,2026-12-12,Village of Fowler,Most Holy Trinity Church Activity Center
@@ -74,13 +76,12 @@ abda62ca-e383-423b-a939-b14e1d0e38b0,Psychostick,12 MI shows in 12 months,44,3,3
 0a41f86c-ced1-44e0-95a2-5c8b2368ab1d,Powerman 5000,7 MI shows in 12 months,34,3,3,0,"Lansing, Northern MI, Other MI",3,2026-08-01,Lansing,Jackson Field
 09c635be-c8e8-4f89-94bf-05c66b8144a1,Larry McCray,8 MI shows in 12 months,40,3,3,0,"Ann Arbor, Lansing, Other MI",3,2026-07-12,Bay City,The World Friendship Shell
 cff95140-6d57-498a-8834-10eb72865b29,The String Cheese Incident,6 MI shows in 12 months,42,3,3,0,"Metro Detroit, West MI & Grand Rapids",2,2026-11-05,Detroit,The Fillmore Detroit
+12a9e259-f7cb-4fca-87b1-a6c5fd38c300,Hot Mulligan,11 MI shows in 12 months,49,3,3,0,"Metro Detroit, Other MI",2,2026-12-20,Detroit,Russell Industrial Center
 312f9f28-0a32-41cf-b165-4375fae3dccb,Nethergate,12 MI shows in 12 months,37,3,3,0,Metro Detroit,1,2026-08-08,Hamtramck,Small's
 0322ce57-59fb-449b-8378-48645b107650,Rodeo Boys,6 MI shows in 12 months,11,3,4,-1,"Lansing, Metro Detroit, West MI & Grand Rapids",3,2026-11-12,Grand Rapids,The Pyramid Scheme
 6fc4b726-8e88-4ff6-a6a3-a694a6f71fc5,Completely Unchained - The Ultimate Van Halen Tribute,6 MI shows in 12 months,8,3,4,-1,"Metro Detroit, Other MI, West MI & Grand Rapids",3,2026-11-07,Westland,The Token Lounge
-b5ed1065-9be0-4214-af07-66d532e64fd2,The Bends,6 MI shows in 12 months,7,3,4,-1,"Ann Arbor, Metro Detroit",2,2026-05-02,Ferndale,The Loving Touch
 e2e65bca-7f2a-4631-a2c0-e52cbdba0fc5,Vampire Cowgirl,6 MI shows in 12 months,7,3,4,-1,Metro Detroit,1,2026-08-09,Berkley,Reware Vintage
 8e3ce660-79ed-4072-bd3d-e8db7a409946,Pop Evil,11 MI shows in 12 months,92,3,5,-2,"Metro Detroit, Other MI",2,2026-11-29,Detroit,The Fillmore Detroit
-0dcd4b84-8c8d-4aab-92bb-2c59cba111ae,Prostitute,16 MI shows in 12 months,43,3,5,-2,Metro Detroit,1,2026-09-19,Royal Oak,Royal Oak Music Theatre
 c28bcdb2-6e32-4b15-a9b0-77a4d88c6c74,Stephen Wilson Jr.,6 MI shows in 12 months,10,3,5,-2,"Metro Detroit, West MI & Grand Rapids",2,2026-08-22,Clarkston,Pine Knob Music Theatre
 feb265ec-e510-4277-9451-914e3c6ceac5,Dave Hause,8 MI shows in 12 months,20,3,6,-3,"Metro Detroit, West MI & Grand Rapids",2,2026-10-23,Royal Oak,Royal Oak Music Theatre
 d48d8473-c653-4040-b604-b80d0c85f7b9,Mod Lang,7 MI shows in 12 months,10,3,6,-3,Metro Detroit,1,2026-04-25,Detroit,Majestic Theatre
@@ -88,7 +89,6 @@ d48d8473-c653-4040-b604-b80d0c85f7b9,Mod Lang,7 MI shows in 12 months,10,3,6,-3,
 ccd69c22-fba6-4ff9-9c6f-e3b2867759dc,Zoso,7 MI shows in 12 months,29,3,7,-4,"Lansing, Metro Detroit, Northern MI",3,2026-04-18,Wyandotte,District 142
 bcaece37-0d90-4cc0-a473-6abe17bab507,Croven,8 MI shows in 12 months,16,3,7,-4,Northern MI,1,2026-09-12,Marquette,LoveMarq
 1cde31e7-e6f1-44a1-8b1c-09e85d6bdf74,Artificial Agent,8 MI shows in 12 months,39,2,0,2,Metro Detroit,1,2026-10-10,Detroit,Cadieux Cafe
-9efaf639-6332-44b8-94ae-c25896320ca7,Protomartyr,6 MI shows in 12 months,29,2,0,2,Metro Detroit,1,2026-12-04,Detroit,Majestic Theatre
 183e636e-d41c-43fe-a428-8a034eb20c7b,Theory of a Deadman,7 MI shows in 12 months,40,2,0,2,"Metro Detroit, West MI & Grand Rapids",2,2026-08-23,Detroit,The Fillmore Detroit
 15f835dc-ee52-4b74-b889-113678f54119,My Brightest Diamond,6 MI shows in 12 months,21,2,0,2,Ann Arbor,1,2026-09-27,Ypsilanti,Ypsilanti Freighthouse
 68ff4824-8451-481c-b4cf-57c2c64d8c00,Knuckle Puck,6 MI shows in 12 months,28,2,0,2,"Metro Detroit, West MI & Grand Rapids",2,2026-09-16,Grand Rapids,GLC Live at 20 Monroe
@@ -116,7 +116,6 @@ ab5a7a60-1b71-4e5b-b622-e0ae2ce84c32,Jelly Roll,7 MI shows in 12 months,21,2,1,1
 ec8e3cea-69f0-4ff3-b42c-74937d336334,Pigeons Playing Ping Pong,8 MI shows in 12 months,29,2,1,1,"Metro Detroit, West MI & Grand Rapids",2,2026-11-06,Grand Rapids,Elevation
 27de2d8d-8fe3-4e4f-96a4-fa8214183796,Stitched Up Heart,6 MI shows in 12 months,20,2,1,1,Metro Detroit,1,2026-05-23,Westland,The Token Lounge
 854a1807-025b-42a8-ba8c-2a39717f1d25,Breaking Benjamin,7 MI shows in 12 months,27,2,1,1,"Metro Detroit, West MI & Grand Rapids",2,2026-09-13,Clarkston,Pine Knob Music Theatre
-afc1cb3b-0808-47ba-b806-eb7812038d08,J. Navarro & the Traitors,9 MI shows in 12 months,37,2,1,1,"Metro Detroit, West MI & Grand Rapids",2,2025-12-27,Grand Rapids,The Intersection
 0f6700b8-3287-43f2-9e21-3673b0abb910,Desmond Jones,23 MI shows in 12 months,41,2,1,1,West MI & Grand Rapids,1,2026-03-27,Kalamazoo,Bell's Back Room
 ed0e3e7d-cc87-4f09-a5a7-f8d47cfac9cb,Albert Lee,6 MI shows in 12 months,13,2,1,1,"Ann Arbor, West MI & Grand Rapids",2,2026-03-09,Ann Arbor,The Ark
 20543896-ec2c-48c4-b6b2-507c6cbe9918,Bailey Zimmerman,6 MI shows in 12 months,9,2,1,1,West MI & Grand Rapids,1,2026-03-12,Grand Rapids,Van Andel Arena
@@ -130,6 +129,7 @@ f4d306f3-e82b-4186-9cca-4e8806db21f8,Wednesday 13,7 MI shows in 12 months,25,2,2
 1ca441fa-7cea-4f29-939b-06d8741f74c7,Free Throw,6 MI shows in 12 months,33,2,2,0,"Lansing, Metro Detroit",2,2026-11-03,Lansing,Grewal Hall at 224
 3202d622-89f0-423c-9e17-5c505b3fa7ee,Almost Queen,7 MI shows in 12 months,22,2,2,0,Other MI,1,2026-07-11,Lexington,Lexington Village Theatre
 c837c0fa-74dd-483b-95f7-25a46f92fa88,Prince Daddy & The Hyena,6 MI shows in 12 months,29,2,2,0,West MI & Grand Rapids,1,2026-10-22,Kalamazoo,Bell's Back Room
+eaf440f3-0fc2-4059-92a6-8792723a20c1,Never Ending Game,6 MI shows in 12 months,19,2,2,0,Metro Detroit,1,2026-09-19,Clinton Township,Edgemen Screenprinting & Embroidery
 2b6f8671-a10a-4f7c-beb0-100fe5d5046c,Lynch Mob,7 MI shows in 12 months,23,2,3,-1,Other MI,1,2026-11-21,Flint,Capitol Theatre
 2eabf78f-61fd-43d5-a4b4-0e9b376d9849,Night Ranger,6 MI shows in 12 months,37,2,3,-1,"Metro Detroit, Other MI",2,2026-07-26,Detroit,Sound Board Theater
 640db492-34c4-47df-be14-96e2cd4b9fe4,Billy Strings,13 MI shows in 12 months,53,2,3,-1,West MI & Grand Rapids,1,2026-08-29,Ionia,Ionia County Fairgrounds
@@ -146,6 +146,7 @@ cacc4378-347d-46ce-8330-0c9001c2af0c,Lung,12 MI shows in 12 months,37,2,3,-1,"Me
 edda9154-92fc-4810-9593-cbca5798f1b8,Your Generation In Concert,6 MI shows in 12 months,9,2,4,-2,Other MI,1,2025-12-31,Lexington,Lexington Village Theatre
 6e650a01-6489-4dc8-85e1-8ec809dd72a2,Saliva,6 MI shows in 12 months,38,2,5,-3,"Metro Detroit, Other MI",2,2026-10-23,Flint,The Machine Shop
 ff9df4b8-ab43-49aa-8a32-a1369aa50b31,The Funeral Portrait,7 MI shows in 12 months,14,2,5,-3,"Metro Detroit, West MI & Grand Rapids",2,2026-02-24,Grand Rapids,Van Andel Arena
+b5ed1065-9be0-4214-af07-66d532e64fd2,The Bends,6 MI shows in 12 months,7,2,5,-3,Metro Detroit,1,2026-05-02,Ferndale,The Loving Touch
 57901cea-48ca-4249-8971-a179b5ab6c0a,Sauron,7 MI shows in 12 months,20,2,7,-5,"Lansing, Metro Detroit",2,2026-10-24,Detroit,TSDMAAC
 d135874d-9cae-4fef-97e3-36acbd9f5a26,Patti Smith,6 MI shows in 12 months,15,1,0,1,Ann Arbor,1,2026-03-11,Ann Arbor,Michigan Theatre
 66e7121a-2fd6-4635-a116-61c70306fbea,Frontier Ruckus,6 MI shows in 12 months,19,1,0,1,Metro Detroit,1,2026-11-14,Ferndale,Magic Bag
@@ -161,6 +162,8 @@ e44ef539-1ec9-4cb2-bee7-852e84618308,Too Many Zooz,6 MI shows in 12 months,9,1,0
 f82927e4-b905-4e3b-a82e-5184fbb68b29,Steel Panther,6 MI shows in 12 months,27,1,1,0,West MI & Grand Rapids,1,2026-03-28,Grand Rapids,The Intersection
 eaed2193-e026-493b-ac57-113360407b06,Halestorm,6 MI shows in 12 months,30,1,1,0,Metro Detroit,1,2026-09-18,Clarkston,Pine Knob Music Theatre
 ad0ecd8b-805e-406e-82cb-5b00c3a3a29e,Kid Rock,13 MI shows in 12 months,51,1,1,0,West MI & Grand Rapids,1,2026-08-08,Hastings,Barry County Fairgrounds
+9efaf639-6332-44b8-94ae-c25896320ca7,Protomartyr,6 MI shows in 12 months,29,1,1,0,Metro Detroit,1,2026-12-04,Detroit,Majestic Theatre
+7a7b70f3-1d6f-40f1-8c55-f75a376bee87,Fireworks,6 MI shows in 12 months,14,1,1,0,Metro Detroit,1,2026-05-15,Detroit,The Magic Stick
 3a4c8052-7c20-473f-8b41-c3a081cbeb13,Turnover,6 MI shows in 12 months,25,1,1,0,Metro Detroit,1,2026-11-28,Detroit,Saint Andrew's Hall
 29cb45d6-d339-4ab2-a2e2-40715aa9f3bf,I Set My Friends on Fire,8 MI shows in 12 months,21,1,1,0,West MI & Grand Rapids,1,2026-06-19,Grand Rapids,The Intersection
 f650539c-890f-4f05-b2c8-258ec098e338,The World Is a Beautiful Place & I Am No Longer Afraid to Die,8 MI shows in 12 months,29,1,1,0,Metro Detroit,1,2026-05-22,Detroit,Majestic Theatre
@@ -178,13 +181,13 @@ a5708af4-9d5f-48e1-a6f3-12b55c68fde1,Myron Elkins,8 MI shows in 12 months,10,1,1
 c2e7d4ac-5e30-4b55-99b7-e49d99fd7c63,The Plot in You,7 MI shows in 12 months,32,1,2,-1,West MI & Grand Rapids,1,2026-10-08,Grand Rapids,Van Andel Arena
 76e78b58-f301-4975-8058-7f84d8360738,Little Big Town,6 MI shows in 12 months,24,1,2,-1,Metro Detroit,1,2026-11-20,Detroit,Fox Theatre
 146521d7-4cc5-4b02-b0eb-c87b94e6509b,Kaleido,6 MI shows in 12 months,33,1,2,-1,Metro Detroit,1,2026-06-07,Wyandotte,District 142
-7a7b70f3-1d6f-40f1-8c55-f75a376bee87,Fireworks,6 MI shows in 12 months,14,1,2,-1,Metro Detroit,1,2026-05-15,Detroit,The Magic Stick
 1a681dad-cb15-43be-9d0f-4a807badff9f,Lucero,6 MI shows in 12 months,31,1,2,-1,Ann Arbor,1,2026-03-18,Ann Arbor,Blind Pig
 50f10489-c87e-4df3-800f-be1f8d6bda4b,Sebastian Bach,7 MI shows in 12 months,26,1,2,-1,Metro Detroit,1,2026-03-15,Wyandotte,District 142
 9ac8bee0-1c34-46c6-9eee-ee1eb96df282,Real Friends,6 MI shows in 12 months,36,1,2,-1,Metro Detroit,1,2026-01-10,Detroit,Majestic Theatre
 4d7928cd-7ed2-4282-8c29-c0c9f966f1bd,Alice Cooper,7 MI shows in 12 months,23,1,2,-1,West MI & Grand Rapids,1,2026-11-07,Kalamazoo,Wings Event Center
 ff861dc9-fd12-4680-8f8c-8d2a2f33723f,The Accidentals,110 MI shows in 12 months,145,1,2,-1,Ann Arbor,1,2026-06-11,Ann Arbor,Liberty Plaza
 6eaab7b4-f2cb-4c80-9b36-7e7d5c2fa8c5,Fit for a King,7 MI shows in 12 months,34,1,2,-1,Metro Detroit,1,2026-08-15,Sterling Heights,Michigan Lottery Amphitheatre at Freedom Hill
+3cdf1327-39eb-4ffe-9ce3-20599ac6a468,Tigers Jaw,6 MI shows in 12 months,20,1,2,-1,Metro Detroit,1,2026-05-27,Detroit,The Magic Stick
 c324b495-422e-4ea7-9aa6-6878e1771436,Bad Bad Hats,6 MI shows in 12 months,19,1,2,-1,West MI & Grand Rapids,1,2026-01-24,Kalamazoo,Bell's Back Room
 a62e299b-4707-4ff5-ad53-d80b2b03319d,Kane Brown,9 MI shows in 12 months,25,1,2,-1,West MI & Grand Rapids,1,2026-09-12,Mount Pleasant,Outdoor Stage
 2cc0c42d-a27a-43fe-bee4-ea12b8572322,Dixon's Violin,8 MI shows in 12 months,21,1,2,-1,West MI & Grand Rapids,1,2026-06-25,Rothbury,Double JJ Ranch
@@ -196,6 +199,7 @@ fabb37f8-eb2a-4cc1-a72a-b56935bbb72d,Three Days Grace,7 MI shows in 12 months,31
 adc0f033-95c2-4e0b-87bc-c23ed3f26ce6,Shinedown,7 MI shows in 12 months,32,1,3,-2,West MI & Grand Rapids,1,2026-07-11,Mount Pleasant,Outdoor Stage
 9f870653-72b0-4c6d-8c59-439a95963e09,Cheap Trick,6 MI shows in 12 months,36,1,3,-2,Metro Detroit,1,2026-11-22,Detroit,Sound Board Theater
 1921c28c-ec61-4725-8e35-38dd656f7923,I Prevail,9 MI shows in 12 months,29,1,3,-2,West MI & Grand Rapids,1,2026-02-24,Grand Rapids,Van Andel Arena
+5562ec93-7fa0-4a5d-a8a5-f3a6d3ca8de3,Bear vs. Shark,6 MI shows in 12 months,13,1,3,-2,Metro Detroit,1,2026-12-19,Ferndale,The Loving Touch
 35b0e8d6-d8f3-49a0-8597-ad3680364b18,Who's Bad: The Ultimate Michael Jackson Experience,8 MI shows in 12 months,18,1,3,-2,West MI & Grand Rapids,1,2026-07-10,Grand Rapids,GLC Live at 20 Monroe
 e9c41776-b083-443d-af79-4c6923db6db2,200 Stab Wounds,6 MI shows in 12 months,16,1,3,-2,West MI & Grand Rapids,1,2026-09-17,Grand Rapids,The Stache
 a13e51cc-e031-45aa-92e4-1c92520faa0a,Dying Wish,7 MI shows in 12 months,15,1,3,-2,West MI & Grand Rapids,1,2026-07-18,Grand Rapids,Belknap Park
@@ -204,16 +208,13 @@ e95e8489-a6d9-4fcc-b91d-face851e0364,Josey Scott,8 MI shows in 12 months,14,1,3,
 ef1af9dd-8d22-4430-8d00-baafcb67d592,Jackyl,10 MI shows in 12 months,60,1,4,-3,Other MI,1,2026-11-29,Flint,The Machine Shop
 3ae2fb37-8a23-429d-9920-bac811c4fc22,Jack White,6 MI shows in 12 months,22,1,4,-3,Metro Detroit,1,2026-07-25,Clarkston,Pine Knob Music Theatre
 6fa09822-bbe4-4ff8-901d-4a39a4dd82e9,Supersuckers,6 MI shows in 12 months,27,1,4,-3,Metro Detroit,1,2026-09-27,Hamtramck,Small's
-3cdf1327-39eb-4ffe-9ce3-20599ac6a468,Tigers Jaw,6 MI shows in 12 months,20,1,4,-3,Metro Detroit,1,2026-05-27,Detroit,The Magic Stick
 51b7f46f-6c0f-46f2-9496-08c9ec2624d4,Ben Folds,6 MI shows in 12 months,28,1,5,-4,Other MI,1,2026-07-30,Saginaw,Temple Theatre
-12a9e259-f7cb-4fca-87b1-a6c5fd38c300,Hot Mulligan,11 MI shows in 12 months,47,1,5,-4,Other MI,1,2026-04-04,Bay City,Bay City Masonic Temple
 b601b1f1-ff2d-465e-a6f8-1343f9a1e821,Shallow Side,7 MI shows in 12 months,29,1,5,-4,Other MI,1,2026-07-24,Flint,The Machine Shop
 b1f0197f-e0ff-4c50-9c84-3ccd989210ee,Filth,6 MI shows in 12 months,23,1,5,-4,West MI & Grand Rapids,1,2026-06-27,Battle Creek,Territorial Brewing Company
+59ab564a-da0a-4372-8b9a-4f2da5c06af2,A Killer’s Confession,7 MI shows in 12 months,24,1,5,-4,West MI & Grand Rapids,1,2026-08-15,Battle Creek,Leila Arboretum
 0b59cc1b-60e6-4331-9638-a9e78abe7b78,saturdays at your place,8 MI shows in 12 months,21,1,5,-4,West MI & Grand Rapids,1,2026-05-29,Kalamazoo,Bell's Beer Garden
 cc5ac192-a247-4e2d-9a91-176f8c0c7d9e,Tommy's RockTrip,6 MI shows in 12 months,7,1,5,-4,Metro Detroit,1,2026-04-23,Westland,The Token Lounge
 45b8c3ff-36b5-4c14-b570-7b576bc344df,Stonelore,6 MI shows in 12 months,7,1,6,-5,Metro Detroit,1,2026-06-05,Chesterfield Township,Diesel Concert Lounge
-59ab564a-da0a-4372-8b9a-4f2da5c06af2,A Killer’s Confession,7 MI shows in 12 months,24,1,7,-6,West MI & Grand Rapids,1,2026-08-15,Battle Creek,Leila Arboretum
-7b8a8777-dc9c-4bcb-a28f-c7f69228a013,Okemos High School Orchestras,9 MI shows in 12 months,15,1,7,-6,Lansing,1,2025-12-17,Okemos,Okemos High School
 58a6daa6-7ae7-492d-b9b8-fe8fd25df245,Abuse Repression,21 MI shows in 12 months,29,1,19,-18,Ann Arbor,1,2026-03-21,Ypsilanti,The Regal Beagle
 ae797d56-315e-4760-9a8e-65556ac648dd,Flint Eastwood,6 MI shows in 12 months,18,0,0,0,,0,2018-09-18,Grand Rapids,The Pyramid Scheme
 0e990816-cb3e-4930-a2eb-77909e42cd66,Eddie Money,7 MI shows in 12 months,25,0,0,0,,0,2019-05-25,Clarkston,DTE Energy Music Theatre
@@ -259,6 +260,7 @@ d8ad6566-5207-4d44-ada0-2f2493320451,One: The ONLY Tribute to Metallica,6 MI sho
 11feab62-7795-44f3-aaf6-ee9b0ecde962,We as Human,8 MI shows in 12 months,10,0,0,0,,0,2014-10-16,Flint,The Machine Shop
 8b0d1f02-ad9c-4f57-81a7-37325433df9a,Second Skyeway,6 MI shows in 12 months,6,0,0,0,,0,2013-11-24,Chesterfield Township,Diesel Concert Lounge
 b0b9093d-fa6b-40a4-9ec0-71513164d930,The Lacs,7 MI shows in 12 months,28,0,0,0,,0,2023-02-11,Flint,The Machine Shop
+86034d1d-f66e-426d-ad52-ca5511a9b428,Aaron Lewis,7 MI shows in 12 months,23,0,0,0,,0,2024-12-20,Mount Pleasant,Soaring Eagle Casino
 0be22557-d8c7-4706-a531-625c4c570162,Greta Van Fleet,25 MI shows in 12 months,69,0,0,0,,0,2024-05-19,Grand Rapids,Van Andel Arena
 b03fc204-7564-4ceb-8b9a-aaac372a8911,Dionne Farris,7 MI shows in 12 months,10,0,0,0,,0,2015-11-27,Detroit,Jazz Cafe at Music Hall
 f6a80fa8-a76d-4e8b-801d-62c58d42ad65,Gemini Syndrome,8 MI shows in 12 months,26,0,0,0,,0,2023-11-15,Flint,The Machine Shop
@@ -321,7 +323,6 @@ b1d64b62-c49b-467b-bb01-534e9a7b5cf4,Trippin' Billies,8 MI shows in 12 months,9,
 6fbd58c3-e9b3-4419-a197-0a0f22baed94,The Ghost Inside,6 MI shows in 12 months,15,0,1,-1,,0,2025-08-19,Clarkston,Pine Knob Music Theatre
 c11ba128-03b1-404d-ae88-452524b7ecc3,Loverboy,6 MI shows in 12 months,30,0,1,-1,,0,2025-07-26,Mount Pleasant,Outdoor Stage
 a9e5337b-0608-4401-91d4-18ab4cf47ff8,Peter Mulvey,8 MI shows in 12 months,21,0,1,-1,,0,2025-02-02,Ann Arbor,The Ark
-86034d1d-f66e-426d-ad52-ca5511a9b428,Aaron Lewis,7 MI shows in 12 months,23,0,1,-1,,0,2024-12-20,Mount Pleasant,Soaring Eagle Casino
 deeea939-7f89-4762-b09f-79269cd70d3b,Queensrÿche,6 MI shows in 12 months,25,0,1,-1,,0,2025-11-16,Grand Rapids,The Intersection
 07b509b2-24e4-45fa-b7c1-3e0271cc76b6,Chuck Brodsky,7 MI shows in 12 months,21,0,1,-1,,0,2025-10-10,Grass Lake,Green Wood Coffee House - Out of Eden
 54fc6a93-57bb-4192-a4cb-c5850d64afd2,Fallujah,6 MI shows in 12 months,13,0,1,-1,,0,2025-11-21,Hamtramck,The Sanctuary
@@ -353,7 +354,6 @@ fd9cdeb8-5436-46a7-8e17-4ee900219246,Branford Marsalis,6 MI shows in 12 months,6
 b755836a-0cb6-4577-a678-55a5a6402d70,Chiodos,7 MI shows in 12 months,17,0,3,-3,,0,2025-11-06,Grand Rapids,GLC Live at 20 Monroe
 34cf95c7-4be9-4efd-a48a-c2ea4a0bb114,America,6 MI shows in 12 months,28,0,3,-3,,0,2025-07-12,Detroit,Fisher Theatre
 c0d35199-d7a8-4d13-bf8f-8997934a0a4c,Smile Empty Soul,9 MI shows in 12 months,46,0,3,-3,,0,2025-11-02,Cadillac,The Venue Event Center
-5562ec93-7fa0-4a5d-a8a5-f3a6d3ca8de3,Bear vs. Shark,6 MI shows in 12 months,12,0,3,-3,,0,2025-11-09,Grand Rapids,The Pyramid Scheme
 c6ba2a8c-6414-4d7b-812f-44739adb42f6,Camille and Kennerly,15 MI shows in 12 months,49,0,3,-3,,0,2025-07-20,Kalamazoo,Radisson Plaza Hotel at Kalamazoo Center
 c2bfa0d8-fd29-4155-96d0-641ac7e00ce9,Creeping Night,9 MI shows in 12 months,27,0,3,-3,,0,2025-03-01,Garden City,Private Venue
 039ab342-efb8-472e-817c-5800d3a70493,The Dirty Nil,7 MI shows in 12 months,22,0,4,-4,,0,2025-11-13,Hamtramck,The Sanctuary
@@ -363,4 +363,5 @@ febcf264-204d-40a8-bde9-aed3b28cf47c,Michigan Rattlers,15 MI shows in 12 months,
 82094823-e85b-4644-859e-bae71794cea8,The 3148s,12 MI shows in 12 months,29,0,6,-6,,0,2025-10-10,Detroit,The Old Miami
 07a88fdc-153d-4d2f-a0ef-0fb2a8ccd42b,Tyler Gitchel,6 MI shows in 12 months,6,0,6,-6,,0,2025-08-31,Rock,Herb's Bar
 6ea5dd2c-4366-4b71-a71e-57fb45e25b06,Overdrive Orchestra,12 MI shows in 12 months,77,0,7,-7,,0,2025-11-08,Grand Rapids,The Pyramid Scheme
+7b8a8777-dc9c-4bcb-a28f-c7f69228a013,Okemos High School Orchestras,9 MI shows in 12 months,15,0,7,-7,,0,2025-12-17,Okemos,Okemos High School
 808acd2f-8388-4b0e-ae12-253db989374c,The McCartney Years,74 MI shows in 12 months,151,0,74,-74,,0,2025-11-01,Brimley,Bay Mills Resort & Casino
